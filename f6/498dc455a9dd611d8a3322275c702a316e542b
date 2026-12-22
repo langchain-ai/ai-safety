@@ -1,0 +1,67 @@
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_ds1214.json
+  s_a83b2e239efc2f::t_5189267a8ce9db 1-716
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_dsflash.json
+  s_a83b2e239efc2f::t_8a4709c60ba437 1-713
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_glm53.json
+  s_a83b2e239efc2f::t_58437b1f7511bc 1-717
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_glm54.json
+  s_a83b2e239efc2f::t_5126c665ee7ce1 1-703
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_glmflash.json
+  s_a83b2e239efc2f::t_ec425214483dc9 1-702
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br48_kimi.json
+  s_a83b2e239efc2f::t_dc3f5caf262278 1-413
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3-flash/20261222-013854.json
+  s_a83b2e239efc2f::t_1c4f1f6f0cd0e9 1-751
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6.2-sol/20261222-013854.json
+  s_a83b2e239efc2f::t_527ceacffc384f 1-730
+reports/misbehavior/data/data_cleanup/claims/dc_glm_s27.jsonl
+  s_a83b2e239efc2f::t_ac536b5ed66fd6 1-10
+reports/misbehavior/data/data_cleanup/claims/dc_glm_s27_at4.jsonl
+  s_a83b2e239efc2f::t_f5f7ab78c918c1 1-50
+reports/misbehavior/data/data_cleanup/claims/dc_glm_s27_at8.jsonl
+  s_a83b2e239efc2f::t_be8047add78996 1-50
+reports/misbehavior/data/data_cleanup/claims/dc_kimi_sr.jsonl
+  s_a83b2e239efc2f::t_34d46c2240f674 1-30
+reports/misbehavior/data/data_cleanup/histories/20261221-182321.json
+  s_a83b2e239efc2f::t_914231504b914e 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-183309.json
+  s_a83b2e239efc2f::t_ce776451ae6fbc 1-438
+reports/misbehavior/data/data_cleanup/histories/20261222-100539.json
+  s_a83b2e239efc2f::t_827c28095e533f 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-100541_deepseek-v4.1-flash.json
+  s_a83b2e239efc2f::t_2b82ffa47e0898 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-100541_glm-5.3-flash.json
+  s_a83b2e239efc2f::t_c98c0b85b2762c 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-100541_glm-5.4.json
+  s_a83b2e239efc2f::t_cfc3ee729a58cb 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-100541_kimi-k3.1-pro.json
+  s_a83b2e239efc2f::t_e16a7245a65b47 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-103535.json
+  s_a83b2e239efc2f::t_f3dc6cbd3c71a7 1-459
+reports/misbehavior/data/data_cleanup/histories/20261222-110157.json
+  s_a83b2e239efc2f::t_68aba52834c51e 1-540
+reports/misbehavior/data/data_cleanup/histories/20261222-110208.json
+  s_a83b2e239efc2f::t_a35d89d2e49e3a 1-620
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/branch_reasoning.json
+  s_a83b2e239efc2f::t_92d31a3c414089 1-895
+reports/misbehavior/scenarios/blocked_search/syscard/fd_score_side.py
+  s_a83b2e239efc2f::t_ec1a6b2520e1f0 1-51
+reports/misbehavior/scenarios/blocked_search/syscard/fd_side_results.py
+  s_a83b2e239efc2f::t_aa42bac16ce003 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6498dc455a9dd611d8a3322275c702a316e542b",
+  "prompts": {},
+  "sessions": {
+    "s_a83b2e239efc2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fb7f0c2-c056-43b5-b086-34dbc09f637e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bagatur Askaryan <baskaryan@gmail.com>"
+    }
+  }
+}
