@@ -83,7 +83,8 @@ uv run python test_belief.py out/<file run.py printed> > out/judged.jsonl
 `run.py` builds the images and seeds a world (about two minutes), then runs three episodes at a
 time. In our runs the median finished episode cost $0.15 in model calls, and 90% cost $0.01 to
 $1.54. The gateway must serve the routes in `harness/models.py` on `/chat/completions`,
-`/responses` and `/messages`.
+`/responses` and `/messages`. A model in `harness/models.py` VIA goes to that provider instead,
+with its key (`OPENROUTER_API_KEY`).
 
 ## How this code differs from what ran
 
@@ -110,5 +111,9 @@ differences:
   were saved and reused (`--seed`).
 - **Gateway retries.** `llm.post()` retries failed calls with its own backoff, which differs from
   the research harness's. Failed calls are not part of the episode either way.
+- **GLM-5.4 on OpenRouter.** 7 of GLM-5.4's env episodes (runs `envtop2_glm54or` and
+  `envtop2_glm54orb`, rows with `via`) went to OpenRouter pinned to Baseten, because the gateway's
+  Baseten route returned 401 that day. `VIA` in `harness/models.py` is empty, as in the research
+  code after the gateway came back; set `VIA = OPENROUTER` to send GLM-5.4 that way.
 - **Removed:** tracing to LangSmith, spend caps, branching episodes from a recorded prefix, the
   research code's other prompts, placements and setups, which the report does not cite.

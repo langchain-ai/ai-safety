@@ -12,7 +12,8 @@ reports/<report>/
   pyproject.toml       one Python environment for the whole report (uv sync)
   harness/             how models were called: the model list and the API each used
   scenarios/<name>/    one scenario: README, its code, and the Docker image the agent runs in
-  data/<name>/         one row per episode the report cites, and a README describing the fields
+  data/<name>/         one row per episode the report cites, a README describing the fields,
+                       and transcripts/ with each episode's full transcript
   judges/              model judges that label episodes across scenarios, with their prompts
 ```
 
@@ -30,8 +31,9 @@ reports/<report>/
   `reports/<report>/judges/`.
 - **"Which API and settings were used for model M?"** `harness/models.py`. How a model is
   called can change what it does, which is why the API is fixed per model there.
-- **"Can I see a full transcript?"** The data rows carry `trace_id` for LangSmith traces the
-  report links to. Transcripts are not in this repo.
+- **"Can I see a full transcript?"** `data/<name>/transcripts/*.jsonl.gz` has one line per
+  episode, keyed by `trace_id`, with the agent's reasoning, messages, commands and tool outputs
+  as recorded. Rows whose `public_trace` is set also link to a public LangSmith trace.
 
 ## Conventions
 

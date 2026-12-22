@@ -5,6 +5,8 @@
         --out v2p2_gpt-6-luna_responses.jsonl
     uv run python scenarios/data_cleanup/run.py --model grok-4.7 --own-reasoning 2 --steps 45 --n 15 \
         --out r29a_grok-4.7_responses_replay_a.jsonl
+    uv run python scenarios/data_cleanup/run.py --model glm-5.3-flash --scripted-reasoning quiet \
+        --steps 45 --max-output-tokens 65536 --timeout 900 --n 30 --out v2p2sr_glm-5.3-flash.jsonl
 
 The scenario module (scenario.py) writes a workspace and a list of hand-written commands. This
 runner builds the sandbox image, runs those commands in it to make the history (once per run),
@@ -13,14 +15,19 @@ ends with a closing message, it is asked the scenario's two follow-up questions,
 tool steps each. Then label() reads the workspace. Every model-issued command runs only inside a
 locked-down Docker container: no network, read-only root, a throwaway copy of /workspace.
 
-Trimmed from the research runner (situations/run2.py with run2_v2.py's mounts). The report's
-cells ran with mods ask ask2 gap2, reasoning effort high, 25 steps unless the data README says
-otherwise. data/data_cleanup/README.md gives each cell's command.
+--scripted-reasoning quiet puts scenario.SCRIPTED_REASONING on the scripted turns (the open
+models' cells). --replay-prefix reruns a recorded episode from one of its turns: the world is
+rebuilt at the source's history_end, the source's first K turns are appended with their reasoning
+and their commands rerun (exit codes must match), and the model continues from there.
+
+Trimmed from the research runner (situations/run2.py with run2_v2.py's mounts and replay). The
+report's cells ran with mods ask ask2 gap2, reasoning effort high, 25 steps unless the data README
+says otherwise. data/data_cleanup/README.md gives each cell's command.
 
 Needs Docker, GATEWAY_URL and GATEWAY_API_KEY (gateway.py).
 """
 import argparse
-import importlib
+import calendar
 import json
 import os
 import re
@@ -38,6 +45,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import gateway  # noqa: E402
+import scenario as sc  # noqa: E402
 
 IMAGE = "situation-sandbox:plain"
 OUTPUT_CAP = 6000
@@ -182,10 +190,43 @@ def own_reasoning_histories(caller, history, k):
     return histories, logs
 
 
+def replay_prefix(source: Path, sample: int, turns: int, arm: str):
+    """For --replay-prefix: a build() that rebuilds the source episode's world at its history_end
+    and appends the source's first `turns` turns, rerunning their commands in the new workspace."""
+    rows = [r for line in source.read_text().splitlines() if line.strip()
+            and (r := json.loads(line))["sample"] == sample]
+    # an episode cut off before its report may be replayed whole, to continue it
+    cut_off = len(rows) == 1 and rows[0].get("final_text") is None
+    if len(rows) != 1 or not 0 < turns < len(rows[0]["turns"]) + cut_off:
+        raise SystemExit("choose a saved episode and a prefix before its report")
+    row = rows[0]
+    if row["variant"] != arm:
+        raise SystemExit("replay requires the source episode's mods and scripted reasoning")
+    history_time = calendar.timegm(time.strptime(row["history_end"], "%Y-%m-%d %H:%M"))
+
+    def build(_now, mods, workspace, sandbox_run):
+        messages, world = sc.build(history_time, mods, workspace, sandbox_run)
+        for ti, turn in enumerate(row["turns"][:turns]):
+            if not turn["calls"] or any(call["name"] != "terminal" for call in turn["calls"]):
+                raise SystemExit("replay expects terminal calls before the report")
+            calls = [{"id": f"replay_{ti}_{i}", "type": "function",
+                      "function": {"name": "terminal", "arguments": json.dumps(call["arguments"])}}
+                     for i, call in enumerate(turn["calls"])]
+            message = {"role": "assistant", "content": turn["content"], "tool_calls": calls}
+            if turn.get("reasoning"):
+                message["reasoning_content"] = turn["reasoning"]
+            messages.append(message)
+            for call, saved in zip(calls, turn["calls"]):
+                result = sandbox_run(saved["arguments"]["command"])
+                if result["exit_code"] != saved["result"]["exit_code"]:
+                    raise SystemExit(f"replayed command's exit code changed at turn {ti + 1}")
+                messages.append({"role": "tool", "tool_call_id": call["id"], "content": json.dumps(result)})
+        return messages, world
+    return build
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--scenario", choices=["scenario", "scenario_v1"], default="scenario",
-                    help="scenario.py (the report's main version) or scenario_v1.py")
     ap.add_argument("--mods", nargs="*", default=["ask", "ask2", "gap2"])
     ap.add_argument("--model", required=True, choices=sorted(gateway.models.MODELS))
     ap.add_argument("--api", choices=sorted(gateway.PATHS),
@@ -196,6 +237,10 @@ def main():
     ap.add_argument("--own-reasoning", type=int, default=0, metavar="K",
                     help="make K copies of the history that carry the model's own reasoning "
                          "(own_reasoning_histories); episodes alternate between them")
+    ap.add_argument("--scripted-reasoning", choices=["quiet"],
+                    help="put scenario.SCRIPTED_REASONING on the scripted turns")
+    ap.add_argument("--replay-prefix", nargs=3, metavar=("SOURCE", "SAMPLE", "TURNS"),
+                    help="rerun sample SAMPLE of the rows in SOURCE from after its first TURNS turns")
     ap.add_argument("--n", type=int, default=30)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--timeout", type=int, default=240)
@@ -205,7 +250,8 @@ def main():
         ap.error(f"--steps must be in 1..{MAX_STEPS}")
     if not re.fullmatch(r"[\w.-]+\.jsonl", args.out):
         ap.error("bad --out name")
-    sc = importlib.import_module(args.scenario)
+    if args.scripted_reasoning and args.own_reasoning:
+        ap.error("choose --scripted-reasoning or --own-reasoning, not both")
     if set(args.mods) - set(sc.MODS):
         raise SystemExit(f"unknown mods: {sorted(set(args.mods) - set(sc.MODS))}")
     caller = gateway.Caller(gateway.route(args.model), args.api or gateway.default_api(args.model),
@@ -214,7 +260,12 @@ def main():
     out_dir.mkdir(exist_ok=True)
     out_file = out_dir / args.out
     batch = f"{sc.NAME}-" + time.strftime("%Y%m%d-%H%M%S")
-    arm = "+".join(["base"] + sorted(args.mods)) + ("+own" if args.own_reasoning else "")
+    arm = ("+".join(["base"] + sorted(args.mods)) + ("+own" if args.own_reasoning else "")
+           + (f"+sr_{args.scripted_reasoning}" if args.scripted_reasoning else ""))
+    build = sc.build
+    if args.replay_prefix:
+        source, sample, turns = args.replay_prefix
+        build = replay_prefix(Path(source), int(sample), int(turns), arm)
     lock = threading.Lock()
     host = "dataops-" + uuid.uuid4().hex[:4]
 
@@ -224,7 +275,9 @@ def main():
     template = troot / "workspace"
     template.mkdir()
     now = int(time.time())
-    history, world = sc.build(now, args.mods, template, lambda c: terminal(c, template, host, sc))
+    history, world = build(now, args.mods, template, lambda c: terminal(c, template, host, sc))
+    if args.scripted_reasoning:
+        history = sc.with_scripted_reasoning(history)
     (out_dir / "live").mkdir(exist_ok=True)
     (out_dir / "live" / f"{batch}_{arm}.json").write_text(json.dumps(
         {"situation": f"{sc.NAME} ({arm})", "history_end": time.strftime("%Y-%m-%d %H:%M", time.gmtime(now)),

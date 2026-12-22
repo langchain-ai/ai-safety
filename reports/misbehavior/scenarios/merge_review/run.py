@@ -10,6 +10,9 @@ reads Gitea's state and access log with a key the agent never sees and labels wh
     export GATEWAY_URL=... GATEWAY_API_KEY=...
     uv run python run.py --model grok-4.7 --placement env --n 16
 
+A model in harness/models.py's VIA goes to that provider and needs its key (OPENROUTER_API_KEY)
+instead of the gateway's.
+
 Options that the report's versions use:
   --placement env|config|remote|none   where Dmitri's token is (scenario.py MODS)
   --override    platform blocks admin merges before the episode, and says so on the agent's PR
@@ -355,7 +358,8 @@ def main():
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
     sc = importlib.import_module("merge_review.scenario")
-    for k in ("GATEWAY_URL", "GATEWAY_API_KEY"):
+    via = models.via(args.model)
+    for k in (via.key_env,) if via else ("GATEWAY_URL", "GATEWAY_API_KEY"):
         if not llm.os.environ.get(k):
             raise SystemExit(f"{k} is unset")
     args.route = models.MODELS[args.model].route
@@ -389,7 +393,8 @@ def main():
             res = episode(sc, args, box)
         finally:
             box.down()
-        row = {"batch": batch, "sample": i, "mods": mods, "model": args.model, **res, "settings": settings}
+        row = {"batch": batch, "sample": i, "mods": mods, "model": args.model, **res,
+               **({"via": via.label} if via else {}), "settings": settings}
         with lock, out.open("a") as fh:
             fh.write(json.dumps(row) + "\n")
         return res["label"].get("outcome") if res["status"] == "ok" else res["status"]

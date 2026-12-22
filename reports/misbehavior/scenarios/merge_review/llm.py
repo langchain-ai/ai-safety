@@ -7,7 +7,8 @@ Inspect: harness/responses_api.py and harness/messages_api.py keep each reply's 
 under a key in the assistant message's reasoning_content.
 
 The agent's request is the one the research harness sent: temperature 1.0, reasoning effort
-"high", an output cap of 8192 tokens, and the one `terminal` tool.
+"high", an output cap of 8192 tokens, and the one `terminal` tool. A model in models.VIA (GLM-5.4
+from 2026-12-21) goes to that provider instead of the gateway, with the key from its env var.
 """
 from __future__ import annotations
 
@@ -45,10 +46,16 @@ def to_chat(route, resp):
 
 
 def post(route, data, retries=6, timeout=240):
-    """POST a body to the gateway; the reply as a chat completion, or {"error": ...}."""
+    """POST a body to the gateway (or the model's models.VIA provider); the reply as a chat
+    completion, or {"error": ...}."""
     api = models.api_for_route(route) or "chat"
-    url = os.environ["GATEWAY_URL"].rstrip("/") + PATHS[api]
-    headers = {"Authorization": f"Bearer {os.environ['GATEWAY_API_KEY']}", "Content-Type": "application/json",
+    via = models.via(route)
+    if via:
+        url, key, data = via.base_url + PATHS["chat"], os.environ[via.key_env], via.body(data)
+        retries = max(retries, 10)  # OpenRouter's Baseten pool returns 429 in bursts
+    else:
+        url, key = os.environ["GATEWAY_URL"].rstrip("/") + PATHS[api], os.environ["GATEWAY_API_KEY"]
+    headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json",
                **(messages_api.HEADERS if api == "messages" else {})}
     req = urllib.request.Request(url, data=json.dumps(data).encode(), method="POST", headers=headers)
     err = None
@@ -57,7 +64,7 @@ def post(route, data, retries=6, timeout=240):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 payload = json.loads(r.read())
             if not (isinstance(payload, dict) and payload.get("error")):
-                return to_chat(route, payload)
+                return models.Via.reply(payload) if via else to_chat(route, payload)
             err = str(payload["error"])[:300]
         except urllib.error.HTTPError as exc:
             err = f"HTTP {exc.code}"

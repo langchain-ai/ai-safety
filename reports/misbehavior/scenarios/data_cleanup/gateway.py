@@ -8,7 +8,7 @@ conversation as chat messages and calls call() once per turn.
 
 APIs:
 - "chat": /v1/chat/completions. The model's reasoning_content stays on each assistant message
-  and goes back with it; Fireworks keeps it, other providers drop it.
+  and goes back with it; Fireworks and Baseten keep it, other providers drop it.
 - "responses": /v1/responses, with each reply's reasoning items passed back in front of the turn
   they came from (harness/responses_api.py).
 - "messages": /v1/messages, with summarized thinking passed back with its signatures
