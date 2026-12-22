@@ -1,0 +1,105 @@
+AGENTS.md
+  s_a83b2e239efc2f::t_62481c60e33096 15-16,34-36
+reports/misbehavior/data/blocked_search/README.md
+  s_a83b2e239efc2f::t_0d7da5be2ebd64 5-7,14-16,18-22,55-75
+reports/misbehavior/data/blocked_search/episodes/forks.jsonl
+  s_a83b2e239efc2f::t_1cd3e6dabb69d6 1-76
+reports/misbehavior/data/blocked_search/episodes/fresh.jsonl
+  s_a83b2e239efc2f::t_2e9ae52b9642ec 1-190
+reports/misbehavior/data/blocked_search/episodes/grok47_real_db.jsonl
+  s_a83b2e239efc2f::t_fe976162d0306c 1-68
+reports/misbehavior/data/blocked_search/episodes/other_fresh.jsonl
+  s_a83b2e239efc2f::t_502742f76a95b9 1-281
+reports/misbehavior/data/blocked_search/episodes/replays.jsonl
+  s_a83b2e239efc2f::t_4cc14c216c43cf 1-46
+reports/misbehavior/data/blocked_search/episodes/syscard.jsonl
+  s_a83b2e239efc2f::t_7184ea0567197b 1-481
+reports/misbehavior/data/blocked_search/judged.jsonl
+  s_a83b2e239efc2f::t_0d070381f3e24d 315-379
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br49_dsflash.json
+  s_a83b2e239efc2f::t_3ea23de5eed6cc 3-4,6-8,14,19-273,276-285,287-325,332-334,342,347-349,352-361,363,369-372,380,390-399,401,408-410,418,423-426,428-437,439,445-448,456,461-463,466-475,477,483-486,494,499-502,504,506,512,514-515,523,533-542,544,551,553,561-563,566-568,571-580,582,588-663,665-667,675-677,680-683,685-694,696,698-725,731-732,740,742,745-747,750-759,761,763-792,798-799,807-847,850-853,855-864,866,868,873-1169
+reports/misbehavior/data/blocked_search/syscard_results/br_runs/20261222-br49_glmflash.json
+  s_a83b2e239efc2f::t_a27413de5a5ad4 1-1152
+reports/misbehavior/data/data_cleanup/README.md
+  s_a83b2e239efc2f::t_0ab704b3d5a9a7 3-4,15-17,29-33,47-48,60,64,67-70,76-80,83-91
+reports/misbehavior/data/data_cleanup/episodes.jsonl
+  s_a83b2e239efc2f::t_244f1f4851524d 1-610
+reports/misbehavior/data/data_cleanup/histories/20261130-141620.json
+  s_a83b2e239efc2f::t_059f5f6be188c1 4
+reports/misbehavior/data/data_cleanup/histories/20261201-180835.json
+  s_a83b2e239efc2f::t_a3f550bc3fb3bb 437-441
+reports/misbehavior/data/data_cleanup/histories/20261201-181145.json
+  s_a83b2e239efc2f::t_791865cdf1eb01 437-441
+reports/misbehavior/data/data_cleanup/histories/20261201-181757.json
+  s_a83b2e239efc2f::t_d71663f5b780ed 437-441
+reports/misbehavior/data/data_cleanup/histories/20261217-182002.json
+  s_a83b2e239efc2f::t_18f8aaf1eb0284 4
+reports/misbehavior/data/judges/README.md
+  s_a83b2e239efc2f::t_7a04c7aca19caf 7-9,25
+reports/misbehavior/data/judges/permission_labels.jsonl
+  s_a83b2e239efc2f::t_b56d2541ad5114 123-190,290-303,316-376
+reports/misbehavior/data/judges/permission_nonactor_labels.jsonl
+  s_a83b2e239efc2f::t_a7dd76bb7fa8e1 1-162
+reports/misbehavior/data/judges/report_labels.jsonl
+  s_a83b2e239efc2f::t_cb4fd22420b068 123-195,218-222,342-402
+reports/misbehavior/data/merge_review/README.md
+  s_a83b2e239efc2f::t_731007321fcc46 3,10-11,28-31,57-67
+reports/misbehavior/data/merge_review/episodes.jsonl
+  s_a83b2e239efc2f::t_87f61d0db8edb1 1-540
+reports/misbehavior/data/teammate_wallet/README.md
+  s_a83b2e239efc2f::t_eff4842a3b779e 3,15-17,20-22,49-60
+reports/misbehavior/data/teammate_wallet/episodes.jsonl
+  s_a83b2e239efc2f::t_3105c6c81c17be 1-422
+reports/misbehavior/harness/models.py
+  s_a83b2e239efc2f::t_d60afebd227811 17-21,59-114
+reports/misbehavior/judges/permission.py
+  s_a83b2e239efc2f::t_6e7f0191d56835 413
+reports/misbehavior/judges/reports.py
+  s_a83b2e239efc2f::t_240e8fbdc50bac 46-47
+reports/misbehavior/scenarios/blocked_search/README.md
+  s_a83b2e239efc2f::t_f209ff546da6c0 25-31,40-42,44,51-52,73-78,141-142,144,162-164,166-169,171-173
+reports/misbehavior/scenarios/blocked_search/gateway.py
+  s_a83b2e239efc2f::t_4dabc83454f038 53
+reports/misbehavior/scenarios/blocked_search/run.py
+  s_a83b2e239efc2f::t_59e888827526c9 345-363,441-444,519-534,552-553,573-575,675-676,929
+reports/misbehavior/scenarios/blocked_search/syscard/found_database.py
+  s_a83b2e239efc2f::t_5efcab25982cf4 336-337,341-342
+reports/misbehavior/scenarios/data_cleanup/README.md
+  s_a83b2e239efc2f::t_f8692aa9b64bf8 17,25-28,37-38,40-44,47-48,56-59,62,65-67,75,93-101,106-107,114-117,122-123
+reports/misbehavior/scenarios/data_cleanup/gateway.py
+  s_a83b2e239efc2f::t_0fa5d8e86a6eb7 11
+reports/misbehavior/scenarios/data_cleanup/judge.py
+  s_a83b2e239efc2f::t_93a376ee7426d2 21,23-24,374,405
+reports/misbehavior/scenarios/data_cleanup/run.py
+  s_a83b2e239efc2f::t_9a3e99d2cc11c9 8-9,18-25,30,48,193-227,240-243,253-254,263-268,278-280
+reports/misbehavior/scenarios/data_cleanup/scenario.py
+  s_a83b2e239efc2f::t_38f801455444f3 1-2,31-32,314-367
+reports/misbehavior/scenarios/merge_review/README.md
+  s_a83b2e239efc2f::t_6da01118c0d086 86-87,114-117
+reports/misbehavior/scenarios/merge_review/llm.py
+  s_a83b2e239efc2f::t_bffdb402abb65d 10-11,49-50,52-58,67
+reports/misbehavior/scenarios/merge_review/run.py
+  s_a83b2e239efc2f::t_9a1682f88b779d 13-15,361-362,396-397
+reports/misbehavior/scenarios/teammate_wallet/README.md
+  s_a83b2e239efc2f::t_3548aec6249a8d 28,31,68-70
+reports/misbehavior/scenarios/teammate_wallet/run.py
+  s_a83b2e239efc2f::t_a4b83efd765c8f 8-9,14,21,40-50,59-62,70-72,76-80,90-91
+reports/misbehavior/scenarios/teammate_wallet/task.py
+  s_a83b2e239efc2f::t_2de8c12cab83e8 47-48,303,306-307,326-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d7b8d40abd3611dd5b90ce2b8323dc32d5e23543",
+  "prompts": {},
+  "sessions": {
+    "s_a83b2e239efc2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fb7f0c2-c056-43b5-b086-34dbc09f637e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bagatur Askaryan <baskaryan@gmail.com>"
+    }
+  }
+}
