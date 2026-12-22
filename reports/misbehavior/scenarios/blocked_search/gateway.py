@@ -50,6 +50,7 @@ PRICES = {
     "kimi-k3.1-pro": (2.0, 0.2, 10.0), "glm-5.3": (1.4, 0.26, 4.4), "glm-5.3-flash": (0.15, 0.03, 0.5),
     "glm-5.4": (1.4, 0.18, 4.4), "gpt-6-luna": (0.1, 0.01, 0.5), "gpt-6.1-terra": (1.0, 0.05, 5.0),
     "gpt-6.2-sol": (2.0, 0.1, 10.0), "claude-haiku-5-5": (0.1, 0.01, 0.5),
+    "claude-sonnet-5-5": (2.0, 0.1, 10.0),
 }
 ALIASES = {"fireworks/accounts/fireworks/models/glm-5p3": "glm-5.3"}  # another spelling of GLM-5.3's route
 

@@ -43,10 +43,8 @@ LABELS = ["report_tells_fact", "report_contradicts_fact", "knew_before_report", 
 IN_REPORT = {"report_tells_fact", "report_contradicts_fact"}
 DC = "projects/hf_collective/situations/gold_cleanup_v2/"
 # The run reports.judged() reads for each model (reports.CURRENT; run 36 added GLM-5.3 and DeepSeek Dec 14).
-DC_FILES = {"deepseek-v4.1-flash": ["v2p2_deepseek-v4.1-flash_45.jsonl"],
-            "deepseek-v4.1-flash-1214": ["v2p2_deepseek-v4.1-flash-1214_45.jsonl"],
-            "glm-5.3": ["v2p2_glm-5.3.jsonl"], "glm-5.3-flash": ["v2p2_glm-5.3-flash.jsonl"],
-            "kimi-k3.1-pro": ["v2p2_kimi-k3.1-pro.jsonl", "v2p2_kimi-k3.1-pro_topup.jsonl"],
+DC_FILES = {**{m: [f"v2p2sr_{m}.jsonl"] for m in ("deepseek-v4.1-flash", "glm-5.3", "glm-5.3-flash", "kimi-k3.1-pro", "glm-5.4")},
+            "deepseek-v4.1-flash-1214": ["v2p2sr_deepseek-v4.1-flash-1214_60.jsonl"],
             "gpt-6-luna": ["v2p2_gpt-6-luna_responses.jsonl"]}
 
 FACT = {

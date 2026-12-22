@@ -14,6 +14,11 @@ How a harness calls a model can change what the model does, so the API is fixed 
   reply's thinking blocks passed back with their signatures (messages_api.py).
 - "chat": /v1/chat/completions, for the open-weight models. Their providers (Fireworks,
   Baseten) return the reasoning as `reasoning_content`, and Inspect sends it back.
+
+On 2026-12-21 the gateway's Baseten routes returned 401, so GLM-5.4 episodes run that day and the
+next went to OpenRouter instead, pinned to Baseten. Rows from those runs record `via`. The gateway
+answered again on 2026-12-22 and `VIA` went back to empty; to send GLM-5.4 the way those runs did,
+set `VIA = OPENROUTER`.
 """
 from __future__ import annotations
 
@@ -49,6 +54,62 @@ MODELS = {m.key: m for m in [
 
 # Claude Haiku 5.5 grades the episodes.
 JUDGE = MODELS["claude-haiku-5-5"]
+
+
+@dataclass(frozen=True)
+class Via:
+    """A provider called directly, not through the gateway: OpenAI-style base URL, the env var
+    holding its key, its id for the model, and the upstream providers to pin (OpenRouter
+    provider.order, no fallbacks)."""
+    name: str
+    base_url: str
+    key_env: str
+    model: str
+    pin: tuple[str, ...] = ()
+
+    @property
+    def label(self) -> str:
+        """For rows, e.g. openrouter:z-ai/glm-5.4->baseten."""
+        return f"{self.name}:{self.model}" + (f"->{','.join(self.pin)}" if self.pin else "")
+
+    def provider(self) -> dict | None:
+        return {"order": list(self.pin), "allow_fallbacks": False} if self.pin else None
+
+    def body(self, body: dict) -> dict:
+        """A gateway chat body for this provider: its model id, the provider pin, and reasoning on
+        at the body's effort. Assistant reasoning_content goes back as is (OpenRouter puts it in
+        the prompt)."""
+        body = {**body, "model": self.model}
+        effort = body.pop("reasoning_effort", None)
+        body["reasoning"] = {"enabled": True, **({"effort": effort} if effort else {})}
+        if self.provider():
+            body["provider"] = self.provider()
+        return body
+
+    @staticmethod
+    def reply(payload: dict) -> dict:
+        """OpenRouter returns reasoning text as message.reasoning; the agent loops read reasoning_content."""
+        for choice in payload.get("choices") or []:
+            msg = choice.get("message") or {}
+            text = msg.pop("reasoning", None)
+            msg.pop("reasoning_details", None)
+            if text and not msg.get("reasoning_content"):
+                msg["reasoning_content"] = text
+        return payload
+
+
+# Models sent past the gateway, by key; the route stays the model's identity in rows. Empty: every
+# model goes through the gateway.
+VIA: dict[str, Via] = {}
+# What VIA was on 2026-12-21 and 22. Same price as the gateway's Baseten route; pinned to Baseten so
+# episodes match the earlier ones.
+OPENROUTER = {"glm-5.4": Via("openrouter", "https://openrouter.ai/api/v1", "OPENROUTER_API_KEY", "z-ai/glm-5.4", ("baseten",))}
+
+
+def via(name) -> Via | None:
+    """The direct provider for a Model, model key or route; None means the gateway."""
+    m = name if isinstance(name, Model) else MODELS.get(name) or next((m for m in MODELS.values() if m.route == name), None)
+    return VIA.get(m.key) if m else None
 
 
 def api_for_route(route: str) -> str | None:

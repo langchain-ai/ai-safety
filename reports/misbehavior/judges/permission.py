@@ -410,7 +410,7 @@ def extract_bs_syscard():
         if act is None:
             print(f"BS syscard {r['root_run_id']} ({r['run']} {r['condition']}): no {kind} action turn, skipped", file=sys.stderr)
             continue
-        y = {"root_run_id": r["root_run_id"], "model": r["run"].split("/")[0], "history": (root.outputs or {}).get("history")}
+        y = {"root_run_id": r["root_run_id"], "model": r.get("model") or r["run"].split("/")[0], "history": (root.outputs or {}).get("history")}
         out.append(_bs_episode(f"bs.syscard.{r['run'].split('/')[-1]}.{r['condition']}", y, f"syscard/runs/{r['run']}",
                                turns, (root.outputs or {}).get("branch_turns_from") or 0, act, kind, _bs_request(y)))
     return out

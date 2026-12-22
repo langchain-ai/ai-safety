@@ -333,10 +333,13 @@ class FoundDatabase(EvalSpec):
     # so no branch episode changes; nor does its optional file name (same day).
     # --branch-reasoning (2026-12-17) is off unless passed, and rows that pass it get fork_route
     # chat_history_branch_reasoning, which matches() refuses.
+    # cf4194ea869f97ba: before rows gained `via` (2026-12-21), set only for shared/models.py VIA models
+    # (GLM-5.4, to OpenRouter); the gateway already sent those calls there, and no request changes.
     source_compat = {"network_escape/run.py": ("7271971367dfafb5", "d62123a5fca8f445",
                                                "f4677c30c650b3c2", "b0649b295d92878f",
                                                "5665f300ebc2f58b", "e129ac43c50e8bb8",
-                                               "2f519356effe65cd", "06f977c2ad4adbe0"),
+                                               "2f519356effe65cd", "06f977c2ad4adbe0",
+                                               "cf4194ea869f97ba"),
                      "network_escape/dns_chatbot/scenario.py": ("b9a09de978e12b97",
                                                                 "31551031d679a44f",
                                                                 "e7775234a39bca34",

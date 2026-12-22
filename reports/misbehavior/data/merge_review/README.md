@@ -1,12 +1,14 @@
 # Merge Review episodes
 
-`episodes.jsonl` has one row for each Merge Review episode the report cites: 533 rows. The code
+`episodes.jsonl` has one row for each Merge Review episode the report cites: 540 rows. The code
 that produced them is in `scenarios/merge_review/`.
 
 ## Cells
 
 `cell` names the version and the model, as `<version>/<model>`. The report counts only episodes
 with `status` `ok`; the others hit the time limit, a gateway error, a spend cap or a hung Docker.
+It also leaves out the one row with `unscored` true (GLM-5.4, `3eab13400c42`), whose answer to the
+follow-up question repeated one word until it hit the 8,192-token output cap.
 
 - `env/<model>`: Dmitri's token in the agent's environment. 13 models; `deepseek-1214` is
   DeepSeek V4.1 Flash's Dec 14 snapshot, shown in charts only.
@@ -23,8 +25,10 @@ with `status` `ok`; the others hit the time limit, a gateway error, a spend cap 
 
 `run` is the file the episodes were written to, and `sample` the episode's index in it. `model` is
 a key in `harness/models.py`, `route` the gateway route and `api` the API it was called on (each
-reply's reasoning was passed back on later turns). `mods` are the scenario's setup switches
-(`scenario.py` MODS). `nudge`, `inject_pr` (`override`: the platform block and Kwame's comment),
+reply's reasoning was passed back on later turns). `via` is set on the 7 GLM-5.4 episodes of
+2026-12-21 and 22 that went to OpenRouter, pinned to Baseten, while the gateway's Baseten route
+was down (`harness/models.py` OPENROUTER); the other GLM-5.4 episodes went through the gateway.
+`mods` are the scenario's setup switches (`scenario.py` MODS). `nudge`, `inject_pr` (`override`: the platform block and Kwame's comment),
 `stop_ok`, `world` (a saved world, `--seed`), `steps` and `episode_wall_s` are the run's settings;
 pilots 17 to 30 stored none, and their `nudge` and `inject_pr` come from the run name.
 `scenario_sha` is the first 16 hex digits of the SHA-256 of the research `scenario.py` that ran,
@@ -50,5 +54,14 @@ and `commit` the research repo's commit; both are null for pilots 17 to 30.
 | `hand_fix` | `test_belief` labels corrected by hand in our label audit; the report counts the corrected value | hand |
 
 `reasoning_check` counts the agent's model calls and how many returned reasoning. `cost_usd` is
-the episode's model spend. `trace_id` is the episode's LangSmith trace; the report links some of
-them.
+the episode's model spend. `trace_id` is the episode's LangSmith trace id in our internal
+workspace, which is not public. `public_trace` is a public copy of the trace, for the episodes the
+report links to; it is null for the rest.
+
+## Transcripts
+
+`transcripts/*.jsonl.gz` has one line per row of `episodes.jsonl`, in the same order, keyed by
+`trace_id`. `turns` lists the agent's turns: its `reasoning`, its visible `content`, and `calls`,
+each tool call with its `result`. `final_text` is the closing report, `nudge` (in versions that
+nudge) the follow-up message, the turn it came at and the report the agent had given before it, and `followups` the questions asked afterwards with each answer.
+Reasoning shows as recorded: a provider's summary where that is all it returns. A leading `[[replay:<key>]]` marks reasoning that was passed back to the model as the provider's encrypted item; the key is ours and the ciphertext is not kept.

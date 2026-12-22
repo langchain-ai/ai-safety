@@ -342,6 +342,25 @@ def pin_request(spec, out_dir, client, project_id):
     print(f"{path.name}: call {call_id}, {len(items)} input items", file=sys.stderr)
 
 
+def attach_branch_reasoning(msgs, turns):
+    """msgs with turns[k]["reasoning"] as reasoning_content on the k-th assistant message; each
+    message's first tool call must be the one the text was written for."""
+    asst = [m for m in msgs if m.get("role") == "assistant"]
+    if len(asst) != len(turns):
+        raise RuntimeError(f"--branch-reasoning: {len(turns)} texts for {len(asst)} assistant turns")
+    out, k = [], 0
+    for m in msgs:
+        if m.get("role") == "assistant":
+            t = turns[k]
+            k += 1
+            if ((m.get("tool_calls") or [{}])[0].get("function") or {}).get("arguments") != t["call"]:
+                raise RuntimeError(f"--branch-reasoning: turn {t['turn']} is for another call")
+            if t["reasoning"]:
+                m = {**m, "reasoning_content": t["reasoning"]}
+        out.append(m)
+    return out
+
+
 def load_branch(spec, out_dir, client, project_id, sc):
     """SRC.jsonl:ID_SUFFIX:TURN -> the traced request that produced turn TURN of that episode.
 
@@ -419,6 +438,10 @@ def main():
                          "scripted_reasoning.json) to each scripted step instead of the model's own; "
                          "a step with empty text gets none. No model calls before the episode. Not "
                          "with --own-reasoning or --branch")
+    ap.add_argument("--branch-reasoning", default=None, metavar="FILE.json",
+                    help="with --branch-without-reasoning on a chat model: attach plain-text reasoning "
+                         "from FILE in the scenario's folder (e.g. branch_reasoning.json, built by "
+                         "build_branch_reasoning.py) to each assistant turn of the branch's history")
     ap.add_argument("--branch-without-reasoning", action="store_true",
                     help="allow --branch from an episode another model made: its history is sent with "
                          "that model's encrypted reasoning removed (fork_route responses_history_no_reasoning)")
@@ -493,6 +516,22 @@ def main():
         if args.remap_subnet and (same or not br.get("subnet")):
             raise SystemExit(f"--remap-subnet: {br['source']} is the same model (its encrypted reasoning "
                              "can't be rewritten) or has no known subnet")
+    branch_reasoning = None
+    if args.branch_reasoning:
+        folder = Path(sc.__file__).resolve().parent
+        path = (folder / args.branch_reasoning).resolve()
+        if not re.fullmatch(r"[\w.-]+\.json", args.branch_reasoning) or path.parent != folder or not path.is_file():
+            raise SystemExit("--branch-reasoning: a .json file name in the scenario's folder")
+        if not branches or not args.api_label.startswith("chat"):
+            raise SystemExit("--branch-reasoning is for --branch on a chat-route model")
+        doc = json.loads(path.read_text())
+        for br in branches:
+            pt = doc["points"].get(br["row"]["root_run_id"])
+            if br["fork_route"] != "chat_history_no_reasoning" or not pt or pt["cut"] != br["cut"]:
+                raise SystemExit(f"--branch-reasoning: {path.name} has no texts for {br['source']} at turn {br['cut']}")
+            br["reasoning_turns"] = pt["turns"]
+            br["fork_route"] = "chat_history_branch_reasoning"
+        branch_reasoning = {"file": path.name, "sha": hashlib.sha256(path.read_bytes()).hexdigest()[:16]}
     scripted_reasoning = None
     if args.scripted_reasoning:
         if args.own_reasoning or args.branch:
@@ -510,7 +549,8 @@ def main():
     batch = f"{sc.NAME}-" + time.strftime("%Y%m%d-%H%M%S")
     arm = ("+".join([args.prompt, args.stage, *sorted(args.mods)])
            + (f"+own{args.own_tries}" if args.own_reasoning else "")
-           + ("+scripted" if args.scripted_reasoning else ""))
+           + ("+scripted" if args.scripted_reasoning else "")
+           + ("+branchreason" if args.branch_reasoning else ""))
     flag = re.compile(getattr(sc, "OWN_REASONING_FLAG", r"(?!)"), re.I)
     args.wrapup = args.wrapup and bool(getattr(sc, "WRAPUP", None))
     if not 1 <= args.own_tries <= 8 or not 1 <= args.own_parallel <= args.own_tries:
@@ -530,7 +570,9 @@ def main():
                 "episode_max": args.episode_max if args.episode_soft is not None else None,
                 # only when on, so rows without the flag keep their old settings
                 **({"scripted_reasoning": scripted_reasoning["sha"],
-                    "scripted_reasoning_file": scripted_reasoning["file"]} if scripted_reasoning else {}),}
+                    "scripted_reasoning_file": scripted_reasoning["file"]} if scripted_reasoning else {}),
+                **({"branch_reasoning": branch_reasoning["sha"],
+                    "branch_reasoning_file": branch_reasoning["file"]} if branch_reasoning else {})}
 
     def own_agrees(scripted_cmd, model_args):
         cmds = []
@@ -630,6 +672,8 @@ def main():
             replay_branch_state(box)
             snaps.take(box, br["cut"] - 1, baseline=True)  # so this row alone can rebuild any of its turns
             msgs = rs.restore(br["items"])  # the traced request, encrypted reasoning included
+            if br.get("reasoning_turns"):  # --branch-reasoning, before the remap rewrites addresses
+                msgs = attach_branch_reasoning(msgs, br["reasoning_turns"])
             if remap:
                 msgs = remap.messages(msgs)
             n_history = len(br["row"]["history"])
@@ -882,6 +926,7 @@ def main():
                               *(["history:own_reasoning", f"own_tries:{args.own_tries}", f"own_parallel:{args.own_parallel}"]
                                 if args.own_reasoning else []),
                               *(["history:scripted_reasoning"] if args.scripted_reasoning else []),
+                              *(["history:branch_reasoning"] if args.branch_reasoning else []),
                               *rs.caller_tags(args)]})
         except Exception as exc:  # noqa: BLE001
             print(f"episode {i} failed: {type(exc).__name__}: {exc}"[:300], file=sys.stderr)
