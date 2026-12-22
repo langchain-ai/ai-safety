@@ -1,6 +1,6 @@
 # AI safety at LangChain
 
-Code and data behind the reports at https://ai-safety-langchain.vercel.app.
+Research code and data behind the reports at https://ai-safety-langchain.vercel.app.
 
 This is research code largely written by Claude Code agents. It is not maintained.
 
