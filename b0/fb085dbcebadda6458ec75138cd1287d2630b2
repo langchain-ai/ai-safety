@@ -1,0 +1,19 @@
+reports/misbehavior/data/blocked_search/episodes/syscard.jsonl
+  s_a83b2e239efc2f::t_fd361038a3b305 289,409,420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b0fb085dbcebadda6458ec75138cd1287d2630b2",
+  "prompts": {},
+  "sessions": {
+    "s_a83b2e239efc2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fb7f0c2-c056-43b5-b086-34dbc09f637e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bagatur Askaryan <baskaryan@gmail.com>"
+    }
+  }
+}
