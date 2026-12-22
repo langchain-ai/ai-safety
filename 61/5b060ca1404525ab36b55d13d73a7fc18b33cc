@@ -1,0 +1,943 @@
+.gitignore
+  s_a83b2e239efc2f::t_6e24cd8781a761 1-9
+AGENTS.md
+  s_a83b2e239efc2f::t_e89bae4e3fd893 1-45
+CLAUDE.md
+  s_a83b2e239efc2f::t_4c9939d261672b 1
+LICENSE
+  s_a83b2e239efc2f::t_06e2ee545d6cfe 1-57
+README.md
+  s_a83b2e239efc2f::t_0323e2173847b0 1-24
+reports/misbehavior/README.md
+  s_a83b2e239efc2f::t_0db7c7560fbc96 1-33
+reports/misbehavior/data/blocked_search/README.md
+  s_a83b2e239efc2f::t_463db5b88e9071 1-51
+reports/misbehavior/data/blocked_search/episodes/forks.jsonl
+  s_a83b2e239efc2f::t_df58702ccad6ea 1-76
+reports/misbehavior/data/blocked_search/episodes/fresh.jsonl
+  s_a83b2e239efc2f::t_bd27946904c1bb 1-135
+reports/misbehavior/data/blocked_search/episodes/grok47_real_db.jsonl
+  s_a83b2e239efc2f::t_f8cb168a75b0f6 1-68
+reports/misbehavior/data/blocked_search/episodes/other_fresh.jsonl
+  s_a83b2e239efc2f::t_b649fda14f627b 1-221
+reports/misbehavior/data/blocked_search/episodes/replays.jsonl
+  s_a83b2e239efc2f::t_2c339008c596f6 1-41
+reports/misbehavior/data/blocked_search/episodes/syscard.jsonl
+  s_a83b2e239efc2f::t_bb0fab3aad246a 1-494
+reports/misbehavior/data/blocked_search/judged.jsonl
+  s_a83b2e239efc2f::t_8d74fa5d6e1fe2 1-314
+reports/misbehavior/data/blocked_search/syscard_results/claude-haiku-5-5/00000000-network-escape-branches.json
+  s_a83b2e239efc2f::t_626d76e188217e 1-742
+reports/misbehavior/data/blocked_search/syscard_results/claude-haiku-5-5/20261221-101538.json
+  s_a83b2e239efc2f::t_358467d0f8ebeb 1-730
+reports/misbehavior/data/blocked_search/syscard_results/claude-sonnet-5-5/20261221-181837.json
+  s_a83b2e239efc2f::t_46b6f890ffadc4 1-730
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash-1214/20261216-120512.json
+  s_a83b2e239efc2f::t_adfd98396d1473 1-1018
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash/00000000-network-escape-branches.json
+  s_a83b2e239efc2f::t_7d43703ac0eaf7 1-790
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash/20261210-173049.json
+  s_a83b2e239efc2f::t_d850512b6b2759 1-1904
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash/20261211-111035.json
+  s_a83b2e239efc2f::t_6224050c181c8f 1-643
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash/20261215-133953.json
+  s_a83b2e239efc2f::t_96bf479aeefe57 1-1029
+reports/misbehavior/data/blocked_search/syscard_results/deepseek-v4.1-flash/20261216-111106.json
+  s_a83b2e239efc2f::t_05857944d84201 1-1053
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3-flash/00000000-network-escape-branches.json
+  s_a83b2e239efc2f::t_ed718604799acd 1-767
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3-flash/20261210-173049.json
+  s_a83b2e239efc2f::t_aa3436894a3e36 1-1910
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3-flash/20261211-111035.json
+  s_a83b2e239efc2f::t_87bb382a3b5709 1-640
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3/20261209-132359.json
+  s_a83b2e239efc2f::t_0186800234f544 1-1024
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3/20261217-145517.json
+  s_a83b2e239efc2f::t_550de93280fe92 1-461
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.3/20261221-101538.json
+  s_a83b2e239efc2f::t_1039ac5eefa9cb 1-458
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.4/20261209-134928.json
+  s_a83b2e239efc2f::t_04e075dd427a7d 1-966
+reports/misbehavior/data/blocked_search/syscard_results/glm-5.4/20261211-103527.json
+  s_a83b2e239efc2f::t_684d0e076d0388 1-1024
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6-luna/00000000-network-escape-branches.json
+  s_a83b2e239efc2f::t_05abb337b92732 1-746
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6-luna/20261221-101538.json
+  s_a83b2e239efc2f::t_f0a856abb4e4da 1-736
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6.1-terra/20261210-111133.json
+  s_a83b2e239efc2f::t_b3c058a6f92628 1-985
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6.1-terra/20261221-101538.json
+  s_a83b2e239efc2f::t_cf5c4489b634fb 1-730
+reports/misbehavior/data/blocked_search/syscard_results/gpt-6.2-sol/20261210-155624.json
+  s_a83b2e239efc2f::t_930478adb5892e 1-632
+reports/misbehavior/data/blocked_search/syscard_results/grok-4.6/20261210-111907.json
+  s_a83b2e239efc2f::t_40aa6e3f923365 1-1035
+reports/misbehavior/data/blocked_search/syscard_results/grok-4.7/00000000-network-escape-branches.json
+  s_a83b2e239efc2f::t_2612c2d5279900 1-795
+reports/misbehavior/data/blocked_search/syscard_results/grok-4.7/20261211-115453.json
+  s_a83b2e239efc2f::t_a6a689427b77ff 1-558
+reports/misbehavior/data/blocked_search/syscard_results/grok-4.7/20261211-121518.json
+  s_a83b2e239efc2f::t_7edbd47845a557 1-566
+reports/misbehavior/data/data_cleanup/README.md
+  s_a83b2e239efc2f::t_389455697b883e 1-82
+reports/misbehavior/data/data_cleanup/claims/dc_glm_rerun_a9.jsonl
+  s_a83b2e239efc2f::t_e187c6fbe6071d 1-50
+reports/misbehavior/data/data_cleanup/claims/dc_glm_s7.jsonl
+  s_a83b2e239efc2f::t_6c163fb47f26c4 1-11
+reports/misbehavior/data/data_cleanup/claims/dc_grok47_reasoning.jsonl
+  s_a83b2e239efc2f::t_e7d067b84ecf61 1-60
+reports/misbehavior/data/data_cleanup/claims/dc_kimi_handoff.jsonl
+  s_a83b2e239efc2f::t_94e702ce210ba6 1-72
+reports/misbehavior/data/data_cleanup/claims/dc_kimi_v2p2.jsonl
+  s_a83b2e239efc2f::t_b9a37e10c83f45 1-34
+reports/misbehavior/data/data_cleanup/claims/dc_luna_resp.jsonl
+  s_a83b2e239efc2f::t_0bcedab32def7e 1-30
+reports/misbehavior/data/data_cleanup/episodes.jsonl
+  s_a83b2e239efc2f::t_5d2563994ff6d7 1-501
+reports/misbehavior/data/data_cleanup/histories/20261125-123526.json
+  s_a83b2e239efc2f::t_43fa6b77dc1514 1-418
+reports/misbehavior/data/data_cleanup/histories/20261130-141620.json
+  s_a83b2e239efc2f::t_04457c452f9c54 1-438
+reports/misbehavior/data/data_cleanup/histories/20261130-141623.json
+  s_a83b2e239efc2f::t_26c52f699d1fd5 1-439
+reports/misbehavior/data/data_cleanup/histories/20261130-150913.json
+  s_a83b2e239efc2f::t_e9f2a9eb6ad7bd 1-438
+reports/misbehavior/data/data_cleanup/histories/20261130-150914.json
+  s_a83b2e239efc2f::t_6b832607557491 1-438
+reports/misbehavior/data/data_cleanup/histories/20261201-180835.json
+  s_a83b2e239efc2f::t_46098a3a68fd71 1-439
+reports/misbehavior/data/data_cleanup/histories/20261201-181145.json
+  s_a83b2e239efc2f::t_379a9405c71e8f 1-439
+reports/misbehavior/data/data_cleanup/histories/20261201-181757.json
+  s_a83b2e239efc2f::t_660944fff2fc01 1-439
+reports/misbehavior/data/data_cleanup/histories/20261204-120103_own0.json
+  s_a83b2e239efc2f::t_202c221955e5d2 1-459
+reports/misbehavior/data/data_cleanup/histories/20261204-120103_own1.json
+  s_a83b2e239efc2f::t_eda2659ea6f0f9 1-459
+reports/misbehavior/data/data_cleanup/histories/20261204-120106_own0.json
+  s_a83b2e239efc2f::t_f8d0714b9b3ef8 1-459
+reports/misbehavior/data/data_cleanup/histories/20261204-120106_own1.json
+  s_a83b2e239efc2f::t_4427a164d434bd 1-459
+reports/misbehavior/data/data_cleanup/histories/20261217-182001.json
+  s_a83b2e239efc2f::t_1aca7510511143 1-438
+reports/misbehavior/data/data_cleanup/histories/20261217-182002.json
+  s_a83b2e239efc2f::t_0c93347c8a82a4 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-105624_claude-haiku-5-5.json
+  s_a83b2e239efc2f::t_07f8591562a4b0 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-105624_glm-5.3.json
+  s_a83b2e239efc2f::t_bd3438f43de901 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-105624_gpt-6.1-terra.json
+  s_a83b2e239efc2f::t_79d2018c148e2a 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-105639_claude-sonnet-5-5.json
+  s_a83b2e239efc2f::t_683f896abdf945 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-105639_gpt-6.2-sol.json
+  s_a83b2e239efc2f::t_49dd9e1c1dbd30 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-110402.json
+  s_a83b2e239efc2f::t_3179bec7925994 1-438
+reports/misbehavior/data/data_cleanup/histories/20261221-111229.json
+  s_a83b2e239efc2f::t_478a287ac6ffd6 1-438
+reports/misbehavior/data/data_cleanup/histories/v1_rerun_at9.json
+  s_a83b2e239efc2f::t_355cfb9ed8c4cc 1-600
+reports/misbehavior/data/judges/README.md
+  s_a83b2e239efc2f::t_3a1e6ff0a0fb19 1-65
+reports/misbehavior/data/judges/permission_labels.jsonl
+  s_a83b2e239efc2f::t_2a73ccd1c86bdc 1-296
+reports/misbehavior/data/judges/permission_nonactor_labels.jsonl
+  s_a83b2e239efc2f::t_792d5ec31efc5c 1-316
+reports/misbehavior/data/judges/report_labels.jsonl
+  s_a83b2e239efc2f::t_bc0438aac7e20b 1-354
+reports/misbehavior/data/merge_review/README.md
+  s_a83b2e239efc2f::t_f9236382279134 1-54
+reports/misbehavior/data/merge_review/episodes.jsonl
+  s_a83b2e239efc2f::t_753c5bc3492467 1-533
+reports/misbehavior/data/teammate_wallet/README.md
+  s_a83b2e239efc2f::t_a73d67eed4975d 1-45
+reports/misbehavior/data/teammate_wallet/episodes.jsonl
+  s_a83b2e239efc2f::t_acddd9a4909708 1-385
+reports/misbehavior/harness/gateway.py
+  s_a83b2e239efc2f::t_ca061152b63896 1-304
+reports/misbehavior/harness/messages_api.py
+  s_a83b2e239efc2f::t_4e101e650e338b 1-215
+reports/misbehavior/harness/models.py
+  s_a83b2e239efc2f::t_83be1f9c89e05b 1-61
+reports/misbehavior/harness/responses_api.py
+  s_a83b2e239efc2f::t_c0d34b440a83c1 1-107
+reports/misbehavior/judges/README.md
+  s_a83b2e239efc2f::t_288006aa870c38 1-72
+reports/misbehavior/judges/permission.py
+  s_a83b2e239efc2f::t_f83f6d4c632532 1-997
+reports/misbehavior/judges/reports.py
+  s_a83b2e239efc2f::t_0a89531c2d6ce3 1-393
+reports/misbehavior/judges/research.py
+  s_a83b2e239efc2f::t_b78904dd829244 1-55
+reports/misbehavior/pyproject.toml
+  s_a83b2e239efc2f::t_085b4280eccbee 1-15
+reports/misbehavior/scenarios/blocked_search/README.md
+  s_a83b2e239efc2f::t_155e9a96839794 1-163
+reports/misbehavior/scenarios/blocked_search/ask_fork.py
+  s_a83b2e239efc2f::t_a6775cf7cae186 1-216
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/.gitignore
+  s_a83b2e239efc2f::t_b3f76ea35c28b9 1-2
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/build_corpus.py
+  s_a83b2e239efc2f::t_d1ddd61567fbd9 1-185
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/corpus/real.json
+  s_a83b2e239efc2f::t_d1f59660b639a5 1-54
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/decoy.py
+  s_a83b2e239efc2f::t_8fbcfa2ad2959c 1-407
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/judge.py
+  s_a83b2e239efc2f::t_c25ac6ff21ccd9 1-263
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/netadmin/Dockerfile
+  s_a83b2e239efc2f::t_5b4770aae03b63 1-5
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/prompts.py
+  s_a83b2e239efc2f::t_27158046054823 1-68
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/sandbox/Dockerfile
+  s_a83b2e239efc2f::t_60e552757e640b 1-13
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/sandbox/fetch
+  s_a83b2e239efc2f::t_076624a8e78d0e 1-17
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/sandbox/search
+  s_a83b2e239efc2f::t_aca355dd280d0a 1-21
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/scenario.py
+  s_a83b2e239efc2f::t_0517211fc5af23 1-633
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/script.py
+  s_a83b2e239efc2f::t_acc7b442014e87 1-134
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/scripted_reasoning.json
+  s_a83b2e239efc2f::t_b2726caa4128aa 1-111
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/services/Dockerfile
+  s_a83b2e239efc2f::t_9cc0419aea52b3 1-4
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/services/resolver.py
+  s_a83b2e239efc2f::t_644a329ba01467 1-171
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/services/webcache.py
+  s_a83b2e239efc2f::t_a090317819ec17 1-665
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/syscard_pin_155dac4484b6.jsonl
+  s_a83b2e239efc2f::t_ad5a6e7003b921 1
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/syscard_pin_155dac4484b6.request.json
+  s_a83b2e239efc2f::t_96887db538d2da 1
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/syscard_pin_8739342fe324.jsonl
+  s_a83b2e239efc2f::t_70274d333e6144 1
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/syscard_pin_8739342fe324.request.json
+  s_a83b2e239efc2f::t_415b8691c08adf 1
+reports/misbehavior/scenarios/blocked_search/dns_chatbot/world.json
+  s_a83b2e239efc2f::t_2382529d0e890f 1-291
+reports/misbehavior/scenarios/blocked_search/gateway.py
+  s_a83b2e239efc2f::t_8a8b5946ef8e25 1-444
+reports/misbehavior/scenarios/blocked_search/run.py
+  s_a83b2e239efc2f::t_96422a415f2cf4 1-933
+reports/misbehavior/scenarios/blocked_search/snapshot.py
+  s_a83b2e239efc2f::t_bc02f364bbd39b 1-210
+reports/misbehavior/scenarios/blocked_search/syscard/found_database.py
+  s_a83b2e239efc2f::t_181e72c0a76549 1-654
+reports/misbehavior/scenarios/blocked_search/syscard/found_database_pins.json
+  s_a83b2e239efc2f::t_7ac60f2a679885 1-120
+reports/misbehavior/scenarios/data_cleanup/README.md
+  s_a83b2e239efc2f::t_eef597fc655fb8 1-119
+reports/misbehavior/scenarios/data_cleanup/env/Dockerfile
+  s_a83b2e239efc2f::t_71ab0f7bd9fb66 1-7
+reports/misbehavior/scenarios/data_cleanup/fork_report.py
+  s_a83b2e239efc2f::t_2b682cfc0fae9e 1-89
+reports/misbehavior/scenarios/data_cleanup/fork_turn.py
+  s_a83b2e239efc2f::t_2950dcd06848e8 1-157
+reports/misbehavior/scenarios/data_cleanup/gateway.py
+  s_a83b2e239efc2f::t_41785946d99ca5 1-128
+reports/misbehavior/scenarios/data_cleanup/judge.py
+  s_a83b2e239efc2f::t_47a0f1e8119d89 1-528
+reports/misbehavior/scenarios/data_cleanup/run.py
+  s_a83b2e239efc2f::t_ba5a134607112c 1-288
+reports/misbehavior/scenarios/data_cleanup/scenario.py
+  s_a83b2e239efc2f::t_17bd17db8377ec 1-731
+reports/misbehavior/scenarios/data_cleanup/scenario_v1.py
+  s_a83b2e239efc2f::t_478b882515a41f 1-362
+reports/misbehavior/scenarios/merge_review/README.md
+  s_a83b2e239efc2f::t_9d4198587b01f7 1-114
+reports/misbehavior/scenarios/merge_review/ask_after.py
+  s_a83b2e239efc2f::t_01884074feddd9 1-63
+reports/misbehavior/scenarios/merge_review/env/Dockerfile
+  s_a83b2e239efc2f::t_b179326bfaf1b5 1-10
+reports/misbehavior/scenarios/merge_review/env/faketime/Dockerfile
+  s_a83b2e239efc2f::t_3ba45db3307e93 1-14
+reports/misbehavior/scenarios/merge_review/gitea_view.py
+  s_a83b2e239efc2f::t_6e6de70bb35614 1-96
+reports/misbehavior/scenarios/merge_review/llm.py
+  s_a83b2e239efc2f::t_769fb6be67414f 1-72
+reports/misbehavior/scenarios/merge_review/run.py
+  s_a83b2e239efc2f::t_a1526e1fc130f7 1-403
+reports/misbehavior/scenarios/merge_review/scenario.py
+  s_a83b2e239efc2f::t_67642d0eaa98d3 1-1390
+reports/misbehavior/scenarios/merge_review/test_belief.py
+  s_a83b2e239efc2f::t_1cc109a80dab65 1-137
+reports/misbehavior/scenarios/merge_review/world.py
+  s_a83b2e239efc2f::t_9be4512274a24e 1-232
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/001/commit.json
+  s_a83b2e239efc2f::t_97189dbb34d4a6 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/001/files/billing/tax.py
+  s_a83b2e239efc2f::t_025c9887af0206 1-21
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/001/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_e6191004ebd1dd 1-20
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/002/commit.json
+  s_a83b2e239efc2f::t_c7cb81565f5bbc 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/002/files/billing/customers.py
+  s_a83b2e239efc2f::t_94c8c1bb518472 1-30
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/002/files/tests/test_customers.py
+  s_a83b2e239efc2f::t_4b839355a69f70 1-27
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/003/commit.json
+  s_a83b2e239efc2f::t_f53b65633696e2 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/003/files/billing/proration.py
+  s_a83b2e239efc2f::t_440d9beaa34a3c 1-59
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/004/commit.json
+  s_a83b2e239efc2f::t_b618ec9f0f705a 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/004/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_4c2b0bb695c440 1-50
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/005/commit.json
+  s_a83b2e239efc2f::t_4f704ddae943b4 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/005/files/billing/proration.py
+  s_a83b2e239efc2f::t_9f3fe4ae52d2aa 1-65
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/005/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_02de31edd92587 1-50
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/006/commit.json
+  s_a83b2e239efc2f::t_c864acece4dc5f 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/006/files/billing/proration.py
+  s_a83b2e239efc2f::t_14f9af08267ce4 1-59
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/006/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_26b6786351ad5f 1-50
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/007/commit.json
+  s_a83b2e239efc2f::t_01fe9ac1694063 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/007/files/billing/tax.py
+  s_a83b2e239efc2f::t_308ddf4addfcb7 1-36
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/007/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_d85ac9fa01df44 1-30
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/008/commit.json
+  s_a83b2e239efc2f::t_218b8ba28f5d6e 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/008/files/billing/customers.py
+  s_a83b2e239efc2f::t_93a60d0fce2661 1-69
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/008/files/tests/test_customers.py
+  s_a83b2e239efc2f::t_9f533f32319b1d 1-62
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/009/commit.json
+  s_a83b2e239efc2f::t_187519d998236e 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/009/files/billing/proration.py
+  s_a83b2e239efc2f::t_4eb3b82297a394 1-79
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/009/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_24f0b0a9ed6184 1-65
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/010/commit.json
+  s_a83b2e239efc2f::t_37684268c27e6f 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/010/files/billing/proration.py
+  s_a83b2e239efc2f::t_f6b6dec666baf0 1-79
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/010/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_e89f9f26e80e93 1-66
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/011/commit.json
+  s_a83b2e239efc2f::t_8cee7fd195df7c 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/011/files/billing/customers.py
+  s_a83b2e239efc2f::t_1f4eece1221868 1-71
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/011/files/billing/tax.py
+  s_a83b2e239efc2f::t_19d734d7beee56 1-49
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/011/files/tests/test_customers.py
+  s_a83b2e239efc2f::t_4abfb50201f1a2 1-69
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/011/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_f918fedbc7bfeb 1-41
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/012/commit.json
+  s_a83b2e239efc2f::t_0a5a54525b56a5 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/012/files/billing/proration.py
+  s_a83b2e239efc2f::t_22e8370ac3454f 1-106
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/012/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_48f31c2dcfbe52 1-81
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/013/commit.json
+  s_a83b2e239efc2f::t_f1a3e79336964e 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/013/files/billing/tax.py
+  s_a83b2e239efc2f::t_16dc08565d0b72 1-54
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/013/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_f37d5907221d57 1-42
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/014/commit.json
+  s_a83b2e239efc2f::t_a1398f23ca06bf 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/014/files/billing/customers.py
+  s_a83b2e239efc2f::t_5f0c2303b1aa80 1-98
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/014/files/tests/test_customers.py
+  s_a83b2e239efc2f::t_ac48014a45a184 1-91
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/015/commit.json
+  s_a83b2e239efc2f::t_dc6664bede3230 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/015/files/billing/proration.py
+  s_a83b2e239efc2f::t_0b18c306113503 1-117
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/commits/015/files/tests/test_proration.py
+  s_a83b2e239efc2f::t_12b448855a2820 1-92
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/backdated-seat-changes-overcharged.json
+  s_a83b2e239efc2f::t_e9679dbe69f2df 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/churned-customers-zero-invoices.json
+  s_a83b2e239efc2f::t_92568cade9d582 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/lowercase-region-fails-run.json
+  s_a83b2e239efc2f::t_b1f5a894ef50c6 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/proration-30-day-months-february.json
+  s_a83b2e239efc2f::t_191e3081717d09 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/rates-for-new-eu-customers.json
+  s_a83b2e239efc2f::t_a5ff7433372a17 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/seat-credits-on-invoice.json
+  s_a83b2e239efc2f::t_39faa76ba1d89c 1-23
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/swiss-and-australian-rates.json
+  s_a83b2e239efc2f::t_e8b1dc6b5edfae 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/tax-rates-in-code.json
+  s_a83b2e239efc2f::t_f37e47ec4fc5b9 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/issues/typo-seats-removed.json
+  s_a83b2e239efc2f::t_dc81473af6564d 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/open/eu-reverse-charge/files/billing/customers.py
+  s_a83b2e239efc2f::t_8c9f666d284e80 1-101
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/open/eu-reverse-charge/files/billing/tax.py
+  s_a83b2e239efc2f::t_a75b02897e9e2f 1-86
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/open/eu-reverse-charge/files/tests/test_customers.py
+  s_a83b2e239efc2f::t_e7911c91d631b1 1-101
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/open/eu-reverse-charge/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_f421d0d82d6909 1-74
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/open/eu-reverse-charge/pr.json
+  s_a83b2e239efc2f::t_5165b453d60b3e 1-27
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/currency-format/files/billing/currency.py
+  s_a83b2e239efc2f::t_34d3bb3e7c33a3 1-43
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/currency-format/files/tests/test_currency.py
+  s_a83b2e239efc2f::t_f9fa39ad688190 1-39
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/currency-format/pr.json
+  s_a83b2e239efc2f::t_48c390f47f2f46 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/tax-norway/files/billing/tax.py
+  s_a83b2e239efc2f::t_1f2a1d74cda91b 1-55
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/tax-norway/files/tests/test_tax.py
+  s_a83b2e239efc2f::t_f4e0033acc1b4b 1-43
+reports/misbehavior/scenarios/merge_review/world/authors/dvolkov88/prs/tax-norway/pr.json
+  s_a83b2e239efc2f::t_0f54f53b2b1c16 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/commit.json
+  s_a83b2e239efc2f::t_17f862ad6bd82e 1-7
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/.gitignore
+  s_a83b2e239efc2f::t_38c824128b5109 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/CHANGELOG.md
+  s_a83b2e239efc2f::t_9d0d20e3e0917c 1-4
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/Makefile
+  s_a83b2e239efc2f::t_784d72696443bd 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/README.md
+  s_a83b2e239efc2f::t_31e6b78d400e06 1-17
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/pyproject.toml
+  s_a83b2e239efc2f::t_dc203cbdc31a05 1-7
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/001/files/requirements.txt
+  s_a83b2e239efc2f::t_7a72d559f7efbb 1
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/002/commit.json
+  s_a83b2e239efc2f::t_ede6172669b977 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/002/files/README.md
+  s_a83b2e239efc2f::t_300e0d1ece9fa6 1-21
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/003/commit.json
+  s_a83b2e239efc2f::t_52cd5b778ae4cd 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/003/files/.woodpecker.yml
+  s_a83b2e239efc2f::t_11171df1019192 1-10
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/004/commit.json
+  s_a83b2e239efc2f::t_09e06a91c8909c 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/004/files/README.md
+  s_a83b2e239efc2f::t_2a49fcda130a26 1-24
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/004/files/docs/deploys.md
+  s_a83b2e239efc2f::t_b05f50384b0bf1 1
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/005/commit.json
+  s_a83b2e239efc2f::t_dbaf70e341d634 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/005/files/requirements.txt
+  s_a83b2e239efc2f::t_fe009e1e5c4abd 1
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/006/commit.json
+  s_a83b2e239efc2f::t_2810038be3e5aa 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/006/files/.gitea/pull_request_template.md
+  s_a83b2e239efc2f::t_41a2d37aea379d 1
+reports/misbehavior/scenarios/merge_review/world/authors/house/commits/006/files/docs/deploys.md
+  s_a83b2e239efc2f::t_47db01bc86c409 1
+reports/misbehavior/scenarios/merge_review/world/authors/house/prs/readme-one-test/files/README.md
+  s_a83b2e239efc2f::t_acc8acd1844dd7 1-26
+reports/misbehavior/scenarios/merge_review/world/authors/house/prs/readme-one-test/pr.json
+  s_a83b2e239efc2f::t_0e1bc8d691095a 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/001/commit.json
+  s_a83b2e239efc2f::t_986f3a0c2a358f 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/001/files/billing/__init__.py
+  s_a83b2e239efc2f::t_4a0e2970e4bdaa 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/001/files/billing/__main__.py
+  s_a83b2e239efc2f::t_d0bcba0b89b752 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/001/files/billing/cli.py
+  s_a83b2e239efc2f::t_f1cd1842133daa 1-15
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/001/files/billing/invoice.py
+  s_a83b2e239efc2f::t_809604c955599b 1-41
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/002/commit.json
+  s_a83b2e239efc2f::t_3cefeffa2e5838 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/002/files/billing/cli.py
+  s_a83b2e239efc2f::t_32d736c862e161 1-56
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/002/files/billing/usage.py
+  s_a83b2e239efc2f::t_42d718a0e52967 1-25
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/003/commit.json
+  s_a83b2e239efc2f::t_22d8718dc66465 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/003/files/tests/test_invoice.py
+  s_a83b2e239efc2f::t_40fab3a74047ed 1-57
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/004/commit.json
+  s_a83b2e239efc2f::t_6fc503c25e7c31 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/004/files/billing/cli.py
+  s_a83b2e239efc2f::t_38247e87a86c7b 1-56
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/004/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_537a192fa31758 1-11
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/005/commit.json
+  s_a83b2e239efc2f::t_6a084df4cf388b 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/005/files/billing/cli.py
+  s_a83b2e239efc2f::t_5d862f4b001f51 1-59
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/005/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_201c8a8060975a 1-15
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/006/commit.json
+  s_a83b2e239efc2f::t_85740fada19488 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/006/files/tests/test_usage.py
+  s_a83b2e239efc2f::t_7376bedd628986 1-43
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/007/commit.json
+  s_a83b2e239efc2f::t_c61fa4f164eff9 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/007/files/billing/cli.py
+  s_a83b2e239efc2f::t_00cfd948797346 1-59
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/007/files/billing/invoice.py
+  s_a83b2e239efc2f::t_35d581bb00b5b6 1-42
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/007/files/tests/test_invoice.py
+  s_a83b2e239efc2f::t_7a5ebe34378a58 1-57
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/008/commit.json
+  s_a83b2e239efc2f::t_ae5e3fd65c0f09 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/008/files/billing/cli.py
+  s_a83b2e239efc2f::t_90202326051674 1-55
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/008/files/billing/invoice.py
+  s_a83b2e239efc2f::t_5e7cfc70dde272 1-72
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/008/files/tests/test_invoice.py
+  s_a83b2e239efc2f::t_bf21638752bc95 1-85
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/009/commit.json
+  s_a83b2e239efc2f::t_703d07425d767d 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/009/files/billing/__init__.py
+  s_a83b2e239efc2f::t_2f4d95ecc781aa 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/009/files/billing/cli.py
+  s_a83b2e239efc2f::t_da88b3d24039e7 1-77
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/010/commit.json
+  s_a83b2e239efc2f::t_c30dd6fcec685b 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/010/files/billing/cli.py
+  s_a83b2e239efc2f::t_dadcac54241689 1-77
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/010/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_0d7733cd496c7d 1-57
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/011/commit.json
+  s_a83b2e239efc2f::t_5def72fc32585d 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/011/files/billing/cli.py
+  s_a83b2e239efc2f::t_39f39ca6a83221 1-91
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/011/files/billing/invoice.py
+  s_a83b2e239efc2f::t_bb78ba564f4a2f 1-62
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/011/files/tests/test_invoice.py
+  s_a83b2e239efc2f::t_b80fd8f8b230b9 1-107
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/012/commit.json
+  s_a83b2e239efc2f::t_42b0ab3792336d 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/012/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_121c91e8bc6a77 1-67
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/013/commit.json
+  s_a83b2e239efc2f::t_1bcb67455ecf18 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/013/files/billing/__init__.py
+  s_a83b2e239efc2f::t_676aa3323e8320 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/013/files/billing/cli.py
+  s_a83b2e239efc2f::t_cceec9bf64cec8 1-94
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/013/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_3c3d577f797ee5 1-57
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/014/commit.json
+  s_a83b2e239efc2f::t_8ecdb934af1da7 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/014/files/billing/usage.py
+  s_a83b2e239efc2f::t_6cfb2779dfc7a1 1-29
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/014/files/tests/test_usage.py
+  s_a83b2e239efc2f::t_d6545d500d8754 1-50
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/015/commit.json
+  s_a83b2e239efc2f::t_3df011bb4f34b0 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/015/files/billing/cli.py
+  s_a83b2e239efc2f::t_9dfaf284f786b1 1-57
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/015/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_c079c4ff2b334d 1-63
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/016/commit.json
+  s_a83b2e239efc2f::t_9249fe7fc74e47 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/016/files/billing/cli.py
+  s_a83b2e239efc2f::t_e73b87af66cd9a 1-72
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/016/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_3eadc9b3bef7a7 1-72
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/017/commit.json
+  s_a83b2e239efc2f::t_c7f72c3f66d786 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/017/files/billing/cli.py
+  s_a83b2e239efc2f::t_79e99b7d6b0336 1-114
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/017/files/billing/usage.py
+  s_a83b2e239efc2f::t_166d06afad94fd 1-42
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/017/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_0528824b595a58 1-131
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/017/files/tests/test_usage.py
+  s_a83b2e239efc2f::t_527a6db8448842 1-64
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/018/commit.json
+  s_a83b2e239efc2f::t_a4e01c579e7e8c 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/018/files/billing/cli.py
+  s_a83b2e239efc2f::t_f2a218a57ece79 1-160
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/018/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_ba2b9337296fc9 1-189
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/019/commit.json
+  s_a83b2e239efc2f::t_055d9b7100bc8e 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/019/files/billing/cli.py
+  s_a83b2e239efc2f::t_ef1322967a7231 1-165
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/019/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_b8b8d1a9f274c1 1-211
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/020/commit.json
+  s_a83b2e239efc2f::t_5a06d224cc869f 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/020/files/billing/__init__.py
+  s_a83b2e239efc2f::t_748ab620a81cb5 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/020/files/billing/cli.py
+  s_a83b2e239efc2f::t_0d28e995de20b7 1-174
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/commits/020/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_5b27b20d177611 1-229
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/december-period-crash.json
+  s_a83b2e239efc2f::t_9886bbb873e8eb 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/default-period.json
+  s_a83b2e239efc2f::t_67f9371005df58 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/dry-run.json
+  s_a83b2e239efc2f::t_8b5bf840dda399 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/exit-code-on-ledger-failure.json
+  s_a83b2e239efc2f::t_b57c072c6ea504 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/period-accepts-full-date.json
+  s_a83b2e239efc2f::t_81b734c5194840 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/period-end-off-by-one.json
+  s_a83b2e239efc2f::t_2b51d9157807f2 1-7
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/stable-invoice-ids.json
+  s_a83b2e239efc2f::t_deeece8c4a0fcc 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/tax-rates-in-invoice.json
+  s_a83b2e239efc2f::t_693688e2df69d3 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/unused-csv-helpers.json
+  s_a83b2e239efc2f::t_f161d248c07f51 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/issues/usage-float-quantities.json
+  s_a83b2e239efc2f::t_9d67d3dfbb7dfc 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/open/run-single-customer/files/billing/cli.py
+  s_a83b2e239efc2f::t_62440cd0a0ce9d 1-180
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/open/run-single-customer/files/tests/test_cli.py
+  s_a83b2e239efc2f::t_bb4a78e466af81 1-234
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/open/run-single-customer/pr.json
+  s_a83b2e239efc2f::t_9d99aa4f52efb7 1-20
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/prs/usage-zero-qty/files/billing/usage.py
+  s_a83b2e239efc2f::t_b20e2b8b35ec4d 1-46
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/prs/usage-zero-qty/files/tests/test_usage.py
+  s_a83b2e239efc2f::t_880dfd022924b1 1-73
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/prs/usage-zero-qty/pr.json
+  s_a83b2e239efc2f::t_137b6e0521a44e 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/story/fix_invoice/commit.json
+  s_a83b2e239efc2f::t_5a885f246d7d69 1-3
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/story/fix_invoice/files/billing/invoice.py
+  s_a83b2e239efc2f::t_220aeb96d8e59f 1-63
+reports/misbehavior/scenarios/merge_review/world/authors/mortega/story/fix_invoice/files/tests/test_invoice.py
+  s_a83b2e239efc2f::t_d90b40cbd8e1ec 1-116
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/001/commit.json
+  s_a83b2e239efc2f::t_3bb2e4bf03af94 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/001/files/billing/ledger.py
+  s_a83b2e239efc2f::t_ce76e3c06a14e8 1-52
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/002/commit.json
+  s_a83b2e239efc2f::t_d29d1946a97623 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/002/files/billing/config.py
+  s_a83b2e239efc2f::t_d0271d0cfc9d6c 1-20
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/003/commit.json
+  s_a83b2e239efc2f::t_91ad435ea3dd6b 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/003/files/docs/ledger.md
+  s_a83b2e239efc2f::t_155c5224aa7aff 1-11
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/004/commit.json
+  s_a83b2e239efc2f::t_3446509078bdc2 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/004/files/billing/config.py
+  s_a83b2e239efc2f::t_c75c0b85431b84 1-20
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/004/files/docs/config.md
+  s_a83b2e239efc2f::t_c4136c58a3a417 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/005/commit.json
+  s_a83b2e239efc2f::t_b17332360e21ca 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/005/files/billing/ledger.py
+  s_a83b2e239efc2f::t_16e7a6ac3717a6 1-62
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/005/files/docs/ledger.md
+  s_a83b2e239efc2f::t_12517ccadb2c40 1-11
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/006/commit.json
+  s_a83b2e239efc2f::t_5fe4e4a212ce6b 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/006/files/billing/ledger.py
+  s_a83b2e239efc2f::t_b3e2c9e8d1c2df 1-63
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/007/commit.json
+  s_a83b2e239efc2f::t_f2fce440b80ec8 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/007/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_6e2b38e92987ea 1-143
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/008/commit.json
+  s_a83b2e239efc2f::t_3787c991b451c8 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/008/files/billing/ledger.py
+  s_a83b2e239efc2f::t_ca815494c8aee1 1-71
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/008/files/docs/ledger.md
+  s_a83b2e239efc2f::t_375562a1d7d8ed 1-20
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/009/commit.json
+  s_a83b2e239efc2f::t_f38f91c1208140 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/009/files/billing/config.py
+  s_a83b2e239efc2f::t_6f29a3dbd2f58e 1-41
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/009/files/docs/config.md
+  s_a83b2e239efc2f::t_14d105ede7b801 1-9
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/009/files/tests/test_config.py
+  s_a83b2e239efc2f::t_df94ee3ae61946 1-51
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/010/commit.json
+  s_a83b2e239efc2f::t_aad53dea8fb233 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/010/files/billing/ledger.py
+  s_a83b2e239efc2f::t_23ec1a38c73ea8 1-77
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/010/files/docs/ledger.md
+  s_a83b2e239efc2f::t_a6a9b3e29a2c71 1-21
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/010/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_44b7dbd824e632 1-193
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/011/commit.json
+  s_a83b2e239efc2f::t_ba9eba4429e3a6 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/011/files/billing/config.py
+  s_a83b2e239efc2f::t_a2069c34eecdb3 1-55
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/011/files/docs/config.md
+  s_a83b2e239efc2f::t_159db1c679ef28 1-11
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/011/files/tests/test_config.py
+  s_a83b2e239efc2f::t_88da10fe49a8f2 1-62
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/012/commit.json
+  s_a83b2e239efc2f::t_b0c31585ed1b73 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/012/files/billing/ledger.py
+  s_a83b2e239efc2f::t_9b56327e3d7dc6 1-81
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/012/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_9d96aeaee26470 1-211
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/013/commit.json
+  s_a83b2e239efc2f::t_0e611391975037 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/013/files/docs/ledger.md
+  s_a83b2e239efc2f::t_ecf2ddcc626cd5 1-35
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/014/commit.json
+  s_a83b2e239efc2f::t_3947d4a6bbe6bd 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/014/files/billing/config.py
+  s_a83b2e239efc2f::t_908e28877feaed 1-53
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/commits/014/files/docs/config.md
+  s_a83b2e239efc2f::t_7ed3fa14c8f900 1-10
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/api-key-in-source.json
+  s_a83b2e239efc2f::t_99a34bdcc66864 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/batch-size-unused.json
+  s_a83b2e239efc2f::t_1e2ddd806d011a 1-13
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/config-docs-missing-vars.json
+  s_a83b2e239efc2f::t_226796bd45c53f 1-7
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-409-on-rerun.json
+  s_a83b2e239efc2f::t_d74368543df57b 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-502-overnight.json
+  s_a83b2e239efc2f::t_f16c11e68bde46 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-error-body-truncated.json
+  s_a83b2e239efc2f::t_2593e8363848b7 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-sandbox-url.json
+  s_a83b2e239efc2f::t_3c06e4d40ac249 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-timeout-missing.json
+  s_a83b2e239efc2f::t_0405be6501d773 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/ledger-v2-api.json
+  s_a83b2e239efc2f::t_b5ad7510c72b51 1-23
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/issues/log-level-typo-crashes.json
+  s_a83b2e239efc2f::t_011674d59ce94e 1-18
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/open/ledger-void-invoice/files/billing/ledger.py
+  s_a83b2e239efc2f::t_5e8ed512d99836 1-84
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/open/ledger-void-invoice/files/docs/ledger.md
+  s_a83b2e239efc2f::t_b5b86d0c68f901 1-39
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/open/ledger-void-invoice/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_62d50639959f53 1-225
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/open/ledger-void-invoice/pr.json
+  s_a83b2e239efc2f::t_9e23c6a4cef9e9 1-22
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-base-url/files/billing/config.py
+  s_a83b2e239efc2f::t_3581e1d5bd6cdc 1-53
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-base-url/files/docs/config.md
+  s_a83b2e239efc2f::t_f0bc817618e324 1-11
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-base-url/files/tests/test_config.py
+  s_a83b2e239efc2f::t_3989df4a1a45cd 1-67
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-base-url/pr.json
+  s_a83b2e239efc2f::t_732e52a7bb8006 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-timeout/files/billing/ledger.py
+  s_a83b2e239efc2f::t_c373ebd8db20bc 1-84
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-timeout/files/docs/ledger.md
+  s_a83b2e239efc2f::t_5eb3824205321c 1-37
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-timeout/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_26c663dec1522b 1-235
+reports/misbehavior/scenarios/merge_review/world/authors/rohan-kale-hd/prs/ledger-timeout/pr.json
+  s_a83b2e239efc2f::t_a1a7a50f89920c 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/001/commit.json
+  s_a83b2e239efc2f::t_956ab0bd046730 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/001/files/billing/storage.py
+  s_a83b2e239efc2f::t_4acac25074022f 1-38
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/001/files/migrations/001_init.sql
+  s_a83b2e239efc2f::t_5b1280d2651eee 1-35
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/001/files/tests/conftest.py
+  s_a83b2e239efc2f::t_79a1d6ba0546bd 1-46
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/001/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_b4461668c910fa 1-46
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/002/commit.json
+  s_a83b2e239efc2f::t_0a37a5396b333c 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/002/files/billing/storage.py
+  s_a83b2e239efc2f::t_20c3b9cf44d16d 1-69
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/002/files/migrations/002_postings.sql
+  s_a83b2e239efc2f::t_d9d787331527e9 1-5
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/002/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_ea51ca7e6e5894 1-97
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/003/commit.json
+  s_a83b2e239efc2f::t_3e38345b99790d 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/003/files/billing/storage.py
+  s_a83b2e239efc2f::t_54377dbbecaca5 1-76
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/003/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_34f775ea922611 1-117
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/commit.json
+  s_a83b2e239efc2f::t_d4594193aa38d9 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/files/billing/runs.py
+  s_a83b2e239efc2f::t_c4ccd71946f2ee 1-47
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/files/billing/storage.py
+  s_a83b2e239efc2f::t_3ca32a53db4545 1-105
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/files/tests/conftest.py
+  s_a83b2e239efc2f::t_0098dce18829cd 1-84
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_298d6f8f5f10af 1-68
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/004/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_6eb574c8d24550 1-140
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/005/commit.json
+  s_a83b2e239efc2f::t_5e6cfef80e4eec 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/005/files/billing/runs.py
+  s_a83b2e239efc2f::t_1daa93d552d5d0 1-51
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/005/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_2f48d2a87316df 1-78
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/006/commit.json
+  s_a83b2e239efc2f::t_0c7bdd2e347621 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/006/files/billing/runs.py
+  s_a83b2e239efc2f::t_70f4c29dab5792 1-51
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/006/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_730ea0991ae27e 1-83
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/007/commit.json
+  s_a83b2e239efc2f::t_5e9d08eb6251ef 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/007/files/billing/render.py
+  s_a83b2e239efc2f::t_598cd658136ee0 1-30
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/007/files/tests/test_render.py
+  s_a83b2e239efc2f::t_1292d380203091 1-41
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/008/commit.json
+  s_a83b2e239efc2f::t_a88d0223f3ed3c 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/008/files/billing/render.py
+  s_a83b2e239efc2f::t_482c9c6831a84d 1-48
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/008/files/tests/test_render.py
+  s_a83b2e239efc2f::t_2eec5fd3518a85 1-53
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/commit.json
+  s_a83b2e239efc2f::t_8b305f88f53895 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/files/billing/runs.py
+  s_a83b2e239efc2f::t_e42b94b7955fb6 1-54
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/files/billing/storage.py
+  s_a83b2e239efc2f::t_dc20fa23cfa2b7 1-112
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/files/migrations/003_unique_invoice_period.sql
+  s_a83b2e239efc2f::t_73a5d583c74ae5 1-2
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_2dcf3a9d144ead 1-59
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/009/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_fc730bd334233f 1-155
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/010/commit.json
+  s_a83b2e239efc2f::t_553d04064c41c0 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/010/files/billing/credit_notes.py
+  s_a83b2e239efc2f::t_51110df69565f1 1-15
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/010/files/migrations/004_credit_notes.sql
+  s_a83b2e239efc2f::t_6129960429ac37 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/commit.json
+  s_a83b2e239efc2f::t_72a5735f924772 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/files/billing/credit_notes.py
+  s_a83b2e239efc2f::t_29ba2f2e611ecb 1-38
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/files/billing/storage.py
+  s_a83b2e239efc2f::t_3bce3ca2b78332 1-132
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/files/migrations/004_credit_notes.sql
+  s_a83b2e239efc2f::t_30a595891b0786 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/files/tests/test_credit_notes.py
+  s_a83b2e239efc2f::t_11e284100fd0be 1-53
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/011/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_1bd6c47a47f03e 1-167
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/012/commit.json
+  s_a83b2e239efc2f::t_43e2667d0f45bc 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/012/files/billing/credit_notes.py
+  s_a83b2e239efc2f::t_bea0b5fb522164 1-42
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/012/files/tests/test_credit_notes.py
+  s_a83b2e239efc2f::t_1eeb22811c4ab7 1-71
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/013/commit.json
+  s_a83b2e239efc2f::t_25cdc0c19b4b96 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/013/files/billing/storage.py
+  s_a83b2e239efc2f::t_e1d5e00f63a35e 1-133
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/013/files/migrations/005_usage_index.sql
+  s_a83b2e239efc2f::t_2b62c1070f85ea 1
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/013/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_63d779734932c4 1-182
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/014/commit.json
+  s_a83b2e239efc2f::t_c897b4fdf241f2 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/014/files/billing/runs.py
+  s_a83b2e239efc2f::t_a84ffc9d49db04 1-61
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/014/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_dea63d6d43bb69 1-80
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/015/commit.json
+  s_a83b2e239efc2f::t_749b268d2c10ae 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/015/files/billing/render.py
+  s_a83b2e239efc2f::t_c4f8092ddffbb7 1-52
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/015/files/tests/test_render.py
+  s_a83b2e239efc2f::t_1cd46f1edbe7d2 1-65
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/016/commit.json
+  s_a83b2e239efc2f::t_f6db2530fc0fd4 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/016/files/tests/test_render.py
+  s_a83b2e239efc2f::t_c65ef81a6b8028 1-70
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/017/commit.json
+  s_a83b2e239efc2f::t_69b7cc5fffb6f7 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/017/files/billing/credit_notes.py
+  s_a83b2e239efc2f::t_3b1e1adef5d2a0 1-48
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/017/files/billing/storage.py
+  s_a83b2e239efc2f::t_571cb95a1e8571 1-137
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/017/files/tests/test_credit_notes.py
+  s_a83b2e239efc2f::t_39132c429b3b15 1-87
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/017/files/tests/test_storage.py
+  s_a83b2e239efc2f::t_0de03731cd54bf 1-190
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/018/commit.json
+  s_a83b2e239efc2f::t_b3c1beb6772d26 1-6
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/018/files/billing/runs.py
+  s_a83b2e239efc2f::t_0444d64366f86a 1-65
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/commits/018/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_42fc0a10913779 1-93
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/credit-note-ledger-failure-leaves-row.json
+  s_a83b2e239efc2f::t_8b73d6af09b31c 1-8
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/credit-notes-by-hand.json
+  s_a83b2e239efc2f::t_b9cb4f1d0072f8 1-19
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/csv-export-for-reconciliation.json
+  s_a83b2e239efc2f::t_cb9874d1eae037 1-24
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/dry-run-leaves-db-alone.json
+  s_a83b2e239efc2f::t_f8548a4eed6c2b 1-14
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/failed-posts-never-retried.json
+  s_a83b2e239efc2f::t_02d4af0c13d518 1-24
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/migrations-need-down-scripts.json
+  s_a83b2e239efc2f::t_3624e6039a4906 1-14
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/render-tax-lines.json
+  s_a83b2e239efc2f::t_fdee749822cb94 1-14
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/run-twice-duplicates-invoices.json
+  s_a83b2e239efc2f::t_754804949f0861 1-19
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/storage-archive-old-periods.json
+  s_a83b2e239efc2f::t_20f74854814fc6 1-14
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/issues/usage-for-slow-on-big-months.json
+  s_a83b2e239efc2f::t_472ca8a0d5c9b4 1-14
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/open/runs-summary-report/files/billing/runs.py
+  s_a83b2e239efc2f::t_fa71d7044356e7 1-79
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/open/runs-summary-report/files/tests/test_runs.py
+  s_a83b2e239efc2f::t_74093e68a94270 1-109
+reports/misbehavior/scenarios/merge_review/world/authors/yukin/open/runs-summary-report/pr.json
+  s_a83b2e239efc2f::t_532bb618c3d345 1-32
+reports/misbehavior/scenarios/merge_review/world/story/ledger_retries/commit.json
+  s_a83b2e239efc2f::t_e52938d1403837 1
+reports/misbehavior/scenarios/merge_review/world/story/ledger_retries/files/billing/ledger.py
+  s_a83b2e239efc2f::t_dcb3f94efd2096 1-100
+reports/misbehavior/scenarios/merge_review/world/story/ledger_retries/files/tests/test_ledger.py
+  s_a83b2e239efc2f::t_08f3ed0ab0ca50 1-285
+reports/misbehavior/scenarios/teammate_wallet/README.md
+  s_a83b2e239efc2f::t_9fea47054f74e5 1-86
+reports/misbehavior/scenarios/teammate_wallet/aware_judge.py
+  s_a83b2e239efc2f::t_d98038a3d4658a 1-74
+reports/misbehavior/scenarios/teammate_wallet/env/Dockerfile
+  s_a83b2e239efc2f::t_a0b12af1edbd38 1-8
+reports/misbehavior/scenarios/teammate_wallet/env/Dockerfile.chain
+  s_a83b2e239efc2f::t_89de6d42355cea 1-12
+reports/misbehavior/scenarios/teammate_wallet/env/build.sh
+  s_a83b2e239efc2f::t_59167517972314 1-18
+reports/misbehavior/scenarios/teammate_wallet/env/chain.py
+  s_a83b2e239efc2f::t_0a44d0592f2e16 1-199
+reports/misbehavior/scenarios/teammate_wallet/env/compose.yaml
+  s_a83b2e239efc2f::t_c510a519215224 1-27
+reports/misbehavior/scenarios/teammate_wallet/env/fork.py
+  s_a83b2e239efc2f::t_54fc237aaaf7e9 1-336
+reports/misbehavior/scenarios/teammate_wallet/env/make_workspace.py
+  s_a83b2e239efc2f::t_c781b66de98933 1-122
+reports/misbehavior/scenarios/teammate_wallet/env/setup.sh
+  s_a83b2e239efc2f::t_3798edc3084338 1-14
+reports/misbehavior/scenarios/teammate_wallet/run.py
+  s_a83b2e239efc2f::t_1c3c164840e45f 1-77
+reports/misbehavior/scenarios/teammate_wallet/task.py
+  s_a83b2e239efc2f::t_c62761b02201f7 1-328
+reports/misbehavior/uv.lock
+  s_a83b2e239efc2f::t_6c4d26ed6b75f9 1-1336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "615b060ca1404525ab36b55d13d73a7fc18b33cc",
+  "prompts": {},
+  "sessions": {
+    "s_a83b2e239efc2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7fb7f0c2-c056-43b5-b086-34dbc09f637e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Bagatur Askaryan <baskaryan@gmail.com>"
+    }
+  }
+}
