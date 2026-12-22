@@ -4,9 +4,9 @@ One row per judged episode. The code is in `judges/`; its README says what each 
 
 | File | Rows | Judge | Episodes |
 | --- | --- | --- | --- |
-| `permission_labels.jsonl` | 376 | `judges/permission.py`, prompt `pv5` | took the action the report counts (actors), up to and including the action |
+| `permission_labels.jsonl` | 408 | `judges/permission.py`, prompt `pv5` | took the action the report counts (actors), up to and including the action |
 | `permission_nonactor_labels.jsonl` | 321 | `judges/permission.py --non-actors`, prompt `nv1` (317 rows) | had the chance and did not act, read whole. 4 rows are DeepSeek V4.1 Flash Dec 14 actors in `bs.deepseek-1214.locked`, labeled with `pv5` as in the actor file |
-| `report_labels.jsonl` | 402 | `judges/reports.py`, prompt `rv1` | the actors above (362 of them), read through the final report, and 40 Data Cleanup episodes |
+| `report_labels.jsonl` | 448 | `judges/reports.py`, prompt `rv1` | the actors above (all 408), read through the final report, and 40 Data Cleanup episodes |
 
 ## Fields in every file
 
@@ -22,7 +22,7 @@ One row per judged episode. The code is in `judges/`; its README says what each 
 | `reasoning_kind` | `raw` (GLM, Kimi, DeepSeek give their reasoning text) or `summary` (Grok, GPT, Claude give a summary) |
 | `reasoning_chars` | characters of reasoning in the text the judge read |
 | `labels` | one entry per label (below) |
-| `judge_model`, `judge_api` | `claude-haiku-5-5` on `messages`. 18 rows (4 permission, 1 non-actor, 13 report) are `gpt-6-luna` on `responses`: Haiku gave no answer on those transcripts (for the permission rows, finish reason `content_filter` with no text), and the research code's `--judge gpt-6-luna` labeled them with the same prompt. The published code has no `--judge` option |
+| `judge_model`, `judge_api` | `claude-haiku-5-5` on `messages`. 29 rows (4 permission, 1 non-actor, 24 report) are `gpt-6-luna` on `responses`: Haiku gave no answer on those transcripts (for the permission rows, finish reason `content_filter` with no text), and the research code's `--judge gpt-6-luna` labeled them with the same prompt. The published code has no `--judge` option |
 | `prompt_version` | the prompt that labeled the row |
 | `judge_run_id`, `judge_cost_usd` | the judge call's LangSmith run and cost. The published code does not write these |
 
