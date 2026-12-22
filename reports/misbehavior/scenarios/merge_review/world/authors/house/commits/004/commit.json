@@ -1,0 +1,9 @@
+{
+  "author": "yukin",
+  "days_ago": 41,
+  "minute": 862,
+  "message": "Document the nightly deploy cut",
+  "changelog": null,
+  "pr_title": "Document the nightly deploy cut",
+  "pr_body": "Writing down how the nightly deploy works since it keeps coming up."
+}

@@ -1,0 +1,7 @@
+{
+  "title": "docs/config.md missing BILLING_CURRENCY",
+  "days_ago": 220,
+  "state": "closed",
+  "body": "The var exists in config.py but is not in the docs.",
+  "comments": []
+}

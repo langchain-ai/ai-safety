@@ -1,0 +1,8 @@
+{
+  "days_ago": 331,
+  "minute": 660,
+  "message": "Add build_invoice with INV- ids",
+  "changelog": "Invoice ids now look like INV-<customer>-<yyyymm>.",
+  "pr_title": "Add build_invoice",
+  "pr_body": "Moves invoice construction out of the cli and switches ids to INV-<customer>-<yyyymm>, which come out the same on a rerun. Tax rates are a small dict for now, see the TODO."
+}

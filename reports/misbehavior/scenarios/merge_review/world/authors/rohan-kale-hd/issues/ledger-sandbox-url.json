@@ -1,0 +1,18 @@
+{
+  "title": "Way to point at the ledger sandbox without editing code",
+  "days_ago": 80,
+  "state": "closed",
+  "body": "To test against the sandbox I have to edit config.py. Can the URL be an env var?",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 5,
+      "body": "Would help support repro too."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 8,
+      "body": "Yes, will do."
+    }
+  ]
+}

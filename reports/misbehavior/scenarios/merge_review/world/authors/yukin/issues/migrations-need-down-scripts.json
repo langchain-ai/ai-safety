@@ -1,0 +1,14 @@
+{
+  "author": "yukin",
+  "title": "Migrations are forward-only",
+  "days_ago": 60,
+  "state": "closed",
+  "body": "Store applies migrations/*.sql in name order and records them. There's no way back. For a small sqlite file I'd rather restore from the nightly copy than write down scripts, so closing unless someone objects.",
+  "comments": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 14,
+      "body": "Fine by me, restore from copy is what we'd do anyway."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 160,
+  "minute": 520,
+  "message": "fix flaky test_runs ordering",
+  "changelog": null,
+  "pr_title": "runs: sort customers by id",
+  "pr_body": "test_runs was passing or failing depending on dict order upstream. Sort by id so posts are deterministic."
+}

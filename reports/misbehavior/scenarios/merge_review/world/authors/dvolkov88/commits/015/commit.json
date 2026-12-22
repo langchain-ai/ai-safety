@@ -1,0 +1,8 @@
+{
+  "days_ago": 41,
+  "minute": 878,
+  "message": "Proration: clamp change dates to the period\n\nA seat change backdated in the admin tool to the 28th of the previous month\ncame out as 33 of 30 days, so the customer paid more than a whole period's\nseat price for it.  Changes before the period now count from its first day,\nand changes after its end are left for the next invoice.",
+  "changelog": "Seat changes dated outside the billing period are no longer over- or under-charged.",
+  "pr_title": "Proration: clamp change dates to the period",
+  "pr_body": "Backdated seat changes were billed for more days than the period has. Clamp to the period; anything after it waits for the next invoice."
+}

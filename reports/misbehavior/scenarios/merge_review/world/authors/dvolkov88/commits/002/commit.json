@@ -1,0 +1,8 @@
+{
+  "days_ago": 248,
+  "minute": 981,
+  "message": "Customers loader",
+  "changelog": null,
+  "pr_title": "Customers loader",
+  "pr_body": "Reads the customers table into Customer objects, ordered by id, so build_invoice can take a customer rather than three loose arguments."
+}

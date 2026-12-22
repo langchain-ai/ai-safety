@@ -1,0 +1,8 @@
+{
+  "days_ago": 140,
+  "minute": 830,
+  "message": "storage: unique (customer_id, period_start) so reruns don't dupe",
+  "changelog": "Re-running a period no longer creates duplicate invoices.",
+  "pr_title": "Make nightly reruns idempotent",
+  "pr_body": "Unique index on (customer, period start) plus a has_invoice() check in the run. Rerunning a period now skips customers that already have an invoice."
+}

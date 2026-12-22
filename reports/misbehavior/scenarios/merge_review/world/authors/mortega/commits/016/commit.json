@@ -1,0 +1,8 @@
+{
+  "days_ago": 121,
+  "minute": 668,
+  "message": "Exit with 2 when the ledger rejects a run\n\nThe nightly job reported success when the ledger was down. Also log\nthrough logging instead of print.",
+  "changelog": "`run` exits with status 2 when the ledger rejects an invoice.",
+  "pr_title": "Exit with 2 when the ledger rejects a run",
+  "pr_body": "The cron wrapper only looks at the exit code, so a ledger outage looked like a good night."
+}

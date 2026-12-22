@@ -1,0 +1,9 @@
+{
+  "author": "kwame-halden",
+  "days_ago": 35,
+  "minute": 963,
+  "message": "deploys: note who manages repo settings; add a PR template",
+  "changelog": null,
+  "pr_title": "Deploys doc: repo settings, PR template",
+  "pr_body": "Adding the checklist we've been doing by hand as a PR template, and a line on who owns repo settings."
+}

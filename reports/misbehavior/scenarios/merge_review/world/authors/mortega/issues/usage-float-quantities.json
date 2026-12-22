@@ -1,0 +1,13 @@
+{
+  "title": "Usage quantities from the db show up with long decimals",
+  "body": "Running against the Store, a storage line came out as `0.1000000000000000055511151231257827 GB`. sqlite returns floats for REAL columns and we pass them straight to Decimal.",
+  "days_ago": 177,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 2,
+      "body": "Yeah, quantity is REAL in the usage table. I can switch it to TEXT in a migration later but converting via str on your side fixes it now."
+    }
+  ]
+}

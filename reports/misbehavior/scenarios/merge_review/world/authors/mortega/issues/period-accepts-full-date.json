@@ -1,0 +1,18 @@
+{
+  "title": "Accept a full date for --period",
+  "body": "lfarah's month-end runbook has `--period 2026-10-31` in a couple of places and that fails with \"bad period\". We could accept YYYY-MM-DD and use its month.",
+  "days_ago": 16,
+  "state": "open",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 4,
+      "body": "Either is fine, I can also fix the runbook. It's just easy to paste the close date."
+    },
+    {
+      "author": "mortega",
+      "hours_after_open": 5,
+      "body": "Let's fix the runbook for now and I'll pick this up after the --customer change."
+    }
+  ]
+}

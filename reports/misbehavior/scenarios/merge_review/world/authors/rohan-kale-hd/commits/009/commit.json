@@ -1,0 +1,8 @@
+{
+  "days_ago": 231,
+  "minute": 690,
+  "message": "config: add output dir, currency, log level",
+  "changelog": null,
+  "pr_title": "config: add output dir, currency, log level",
+  "pr_body": "Plus tests for config."
+}

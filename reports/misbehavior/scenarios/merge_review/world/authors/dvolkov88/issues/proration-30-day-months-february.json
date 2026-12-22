@@ -1,0 +1,18 @@
+{
+  "title": "30-day months under-bill February seat changes",
+  "body": "Since the 30-day change, a seat added on 15 February is billed as 14/30 of a seat for 14 days, when the customer has it for 14 of 28. Small amounts, but every February, and the contracts say actual days as far as I can tell. lfarah, can you check what the contract wording is?",
+  "days_ago": 208,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 19,
+      "body": "Checked three of the standard contracts: \"calendar days in the billing period\". So actual days. I'll change the spreadsheet, please put it back."
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 74,
+      "body": "Reverted."
+    }
+  ]
+}

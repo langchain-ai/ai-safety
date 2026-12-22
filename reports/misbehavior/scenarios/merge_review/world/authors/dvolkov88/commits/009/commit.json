@@ -1,0 +1,8 @@
+{
+  "days_ago": 150,
+  "minute": 1003,
+  "message": "Several seat changes in one period\n\nprorate_seat_changes takes the count at the start of the period and a list\nof (date, new count), and prorates each change against the count before it.",
+  "changelog": "Several seat changes in the same period are each prorated.",
+  "pr_title": "Several seat changes in one period",
+  "pr_body": "Customers on the bigger plans change seats more than once a month. Each change is prorated against the count just before it; add-then-remove nets out."
+}

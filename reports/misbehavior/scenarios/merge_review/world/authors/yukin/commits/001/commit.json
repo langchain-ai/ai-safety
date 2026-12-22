@@ -1,0 +1,8 @@
+{
+  "days_ago": 178,
+  "minute": 615,
+  "message": "storage: sqlite store + migrations runner",
+  "changelog": null,
+  "pr_title": "Storage layer: sqlite + migrations",
+  "pr_body": "First cut of billing/storage.py. Migrations in migrations/*.sql get applied on open, tracked in schema_migrations. Only usage_for() so far."
+}

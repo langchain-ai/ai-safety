@@ -1,0 +1,24 @@
+{
+  "author": "lfarah",
+  "title": "Invoices that failed to post last night are still missing from the ledger",
+  "days_ago": 88,
+  "state": "closed",
+  "body": "Three May invoices are in billing but not in the ledger. I think the ledger was down for a bit that night. Can they be pushed again without a full rerun?",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 3,
+      "body": "They're stored locally with no posting row, so we know which ones are missing. Right now only that night's run tries to post them. I'll make each run post anything unposted."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 52,
+      "body": "Merged, tonight's run will pick them up. Tell me if the three still don't show up tomorrow."
+    },
+    {
+      "author": "lfarah",
+      "hours_after_open": 75,
+      "body": "All three there this morning, thanks."
+    }
+  ]
+}

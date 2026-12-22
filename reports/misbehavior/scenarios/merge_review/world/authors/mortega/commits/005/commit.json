@@ -1,0 +1,8 @@
+{
+  "days_ago": 384,
+  "minute": 701,
+  "message": "Handle December in parse_period",
+  "changelog": "Periods in December no longer crash.",
+  "pr_title": "Handle December in parse_period",
+  "pr_body": ""
+}

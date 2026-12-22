@@ -1,0 +1,8 @@
+{
+  "days_ago": 94,
+  "minute": 880,
+  "message": "Add pending and backfill commands",
+  "changelog": "New `pending` command lists stored invoices that were never posted; `backfill` runs a range of periods.",
+  "pr_title": "Add pending and backfill commands",
+  "pr_body": "Two things I wanted during the ledger outage. `pending` prints stored invoices that never got posted and exits 1 if there are any, so the job can alert on it. `backfill 2026-06 2026-08` runs each month in order and stops at the first ledger error."
+}

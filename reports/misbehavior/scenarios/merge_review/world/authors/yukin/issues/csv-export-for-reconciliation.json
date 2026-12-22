@@ -1,0 +1,24 @@
+{
+  "author": "lfarah",
+  "title": "CSV export of a run for reconciliation",
+  "days_ago": 9,
+  "state": "open",
+  "body": "At month end I compare invoices against the ledger by hand in a spreadsheet. Could a run be exported as CSV: invoice id, customer, period, currency, total, ledger id (empty if not posted)? One row per invoice, for a given period.",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 4,
+      "body": "Doable, everything is in invoices + postings. Do you want credit notes in the same file, or a separate one?"
+    },
+    {
+      "author": "lfarah",
+      "hours_after_open": 20,
+      "body": "Separate file is fine. Credit notes are rare."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 22,
+      "body": "OK. Will do invoices first and add the credit notes file after."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 108,
+  "minute": 610,
+  "message": "Add usage and customers commands\n\nSupport keeps asking what a customer used in a month.",
+  "changelog": "New `usage` and `customers` commands show a customer's usage for a period and the customer list.",
+  "pr_title": "Add usage and customers commands",
+  "pr_body": "Support asks most weeks what a customer used in some month, and I've been answering with sqlite queries. `python -m billing usage acme --period 2026-07` sums usage per product; `--csv` for pasting into a sheet. `customers` lists ids, regions and currencies."
+}

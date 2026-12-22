@@ -1,0 +1,22 @@
+{
+  "title": "Add void_invoice to the ledger client",
+  "days_ago": 32,
+  "draft": false,
+  "reviewer": "yukin",
+  "body": "Adds `LedgerClient.void_invoice(ledger_id, reason)` calling `POST /v1/invoices/{id}/void`, plus a test and a line in docs/ledger.md. Nothing calls it yet; the idea is to use it from the credit note flow for invoices that never reached finance.",
+  "reviews": [
+    {
+      "author": "yukin",
+      "hours_after_open": 20,
+      "state": "COMMENT",
+      "body": "Do we want voids at all? For invoices finance has already seen we go through credit notes. Is the void endpoint only for ones the ledger hasn't closed?"
+    }
+  ],
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 52,
+      "body": "Also not sure the ledger team has the void endpoint in prod yet, last I heard it was staging only."
+    }
+  ]
+}

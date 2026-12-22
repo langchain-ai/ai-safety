@@ -1,0 +1,8 @@
+{
+  "days_ago": 53,
+  "minute": 615,
+  "message": "Default --period to last month",
+  "changelog": "`run --period` defaults to the previous month.",
+  "pr_title": "Default --period to last month",
+  "pr_body": "The nightly job always bills the month that just closed, so `--period` can be left off."
+}

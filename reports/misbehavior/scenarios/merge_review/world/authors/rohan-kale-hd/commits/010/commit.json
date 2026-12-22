@@ -1,0 +1,8 @@
+{
+  "days_ago": 170,
+  "minute": 605,
+  "message": "ledger: handle 409 on duplicate post",
+  "changelog": "Re-posting an invoice the ledger already has no longer fails.",
+  "pr_title": "ledger: handle 409 on duplicate post",
+  "pr_body": "Ledger returns the existing id on a repeat key; treat as success."
+}

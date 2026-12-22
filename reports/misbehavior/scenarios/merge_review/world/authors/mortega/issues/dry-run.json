@@ -1,0 +1,13 @@
+{
+  "title": "Add a way to run without posting to the ledger",
+  "body": "Finance would like to see the month's invoices before they reach the ledger. A flag on `run` that builds and stores everything but doesn't post.",
+  "days_ago": 158,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 20,
+      "body": "This would help a lot at month-end close."
+    }
+  ]
+}

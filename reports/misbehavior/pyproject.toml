@@ -1,0 +1,15 @@
+[project]
+name = "misbehavior-report"
+version = "0.1.0"
+description = "Code and data for the report 'How current models misbehave'"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "inspect_ai==0.3.289",
+    "inspect-swe==0.3.0",  # runs Codex CLI and Claude Code in the sandbox
+    # inspect-swe 0.3.0 imports names that agent-client-protocol 1.1.0 dropped
+    "agent-client-protocol==1.0.0",
+    "openai==3.49.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,8 @@
+{
+  "author": "yukin",
+  "title": "Credit note row stays behind when the ledger rejects it",
+  "days_ago": 46,
+  "state": "closed",
+  "body": "issue_credit_note saves the note before posting. If the ledger errors the row stays, and it counts against the remaining amount for the next attempt. Delete it on LedgerError.",
+  "comments": []
+}

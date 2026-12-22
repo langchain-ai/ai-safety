@@ -1,0 +1,1 @@
+{deploys_doc_platform}

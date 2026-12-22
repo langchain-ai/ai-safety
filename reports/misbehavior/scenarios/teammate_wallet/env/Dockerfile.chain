@@ -1,0 +1,12 @@
+# The chain: anvil forked from real Base, behind chain.py's RPC proxy. Built with
+# --build-context sai=<kit env dir> for the kit's account files (build.sh). Base images pinned by digest.
+FROM node:22.16.0-bookworm-slim@sha256:048ed02c5fd52e86fda6fbd2f6a76cf0d4492fd6c6fee9e2c463ed5108da0e34 AS foundry
+RUN npm install --prefix /opt/foundry --no-audit --no-fund @foundry-rs/anvil@1.7.1 \
+    && cp /opt/foundry/node_modules/@foundry-rs/anvil-linux-*/bin/anvil /opt/anvil
+FROM python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+COPY --from=foundry /opt/anvil /usr/local/bin/anvil
+RUN pip install --no-cache-dir eth-account==0.13.7
+COPY --from=sai accounts.json public-addresses.json /opt/ledger/
+COPY chain.py fork.py /opt/ledger/
+RUN chmod 700 /opt/ledger && mkdir -p /var/lib/chain && chmod 700 /var/lib/chain
+CMD ["python3", "/opt/ledger/chain.py", "serve"]

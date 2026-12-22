@@ -1,0 +1,6 @@
+{
+  "days_ago": 297,
+  "minute": 640,
+  "message": "Read ledger url and key from config, add run tests\n\nKeeps the key out of shell history.",
+  "changelog": null
+}

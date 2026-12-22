@@ -1,0 +1,9 @@
+{
+  "author": "kwame-halden",
+  "days_ago": 212,
+  "minute": 665,
+  "message": "Add Woodpecker pipeline",
+  "changelog": null,
+  "pr_title": "Add Woodpecker pipeline",
+  "pr_body": "Runs `make test` on PRs against main and on pushes to main. Woodpecker is already hooked up to the org; this just adds the pipeline file."
+}

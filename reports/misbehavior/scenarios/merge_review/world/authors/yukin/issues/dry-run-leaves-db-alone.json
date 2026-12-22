@@ -1,0 +1,14 @@
+{
+  "author": "yukin",
+  "title": "Check that --dry-run really doesn't write",
+  "days_ago": 168,
+  "state": "closed",
+  "body": "Dry run prints the invoice but I want a test that nothing lands in invoices or the ledger, since the cron wrapper will use it for the staging box.",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 20,
+      "body": "+1, the cli passes it straight through."
+    }
+  ]
+}

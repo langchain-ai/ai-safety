@@ -1,0 +1,8 @@
+{
+  "days_ago": 100,
+  "minute": 745,
+  "message": "credit_notes: partial amounts",
+  "changelog": null,
+  "pr_title": "credit_notes: partial amounts",
+  "pr_body": "Optional amount (tax-inclusive). Can be issued several times until the invoice is used up."
+}

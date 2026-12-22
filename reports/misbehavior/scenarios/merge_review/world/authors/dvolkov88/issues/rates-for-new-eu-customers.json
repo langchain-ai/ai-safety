@@ -1,0 +1,18 @@
+{
+  "title": "VAT rates for the new EU customers",
+  "body": "Sales have signed customers in NL, IE, ES, IT and SE. None of those are in RATES, so their invoices will fail the run. Need the rates in before their first period closes.",
+  "days_ago": 196,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 3,
+      "body": "First two invoices go out on the 1st, the Dutch and the Irish ones."
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 140,
+      "body": "All five are in."
+    }
+  ]
+}

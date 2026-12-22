@@ -1,0 +1,8 @@
+{
+  "days_ago": 150,
+  "minute": 660,
+  "message": "render: plain text invoice",
+  "changelog": null,
+  "pr_title": "render: plain-text invoices for the PDF service",
+  "pr_body": "render_text() for the PDF service. Amounts formatted inline for now."
+}

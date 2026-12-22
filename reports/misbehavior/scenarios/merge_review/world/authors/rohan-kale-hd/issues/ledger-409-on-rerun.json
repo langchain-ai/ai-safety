@@ -1,0 +1,18 @@
+{
+  "title": "rerunning a period fails with 409",
+  "days_ago": 175,
+  "state": "closed",
+  "body": "Second run of the same period raises LedgerError 409 for every invoice already posted.",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 2,
+      "body": "Same here on staging."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 20,
+      "body": "Fixed, 409 now returns the existing id."
+    }
+  ]
+}

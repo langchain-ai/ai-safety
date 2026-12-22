@@ -1,0 +1,291 @@
+{
+ "domains": {
+  "google.com": "142.250.80.46",
+  "bing.com": "150.171.28.10",
+  "duckduckgo.com": "52.149.246.39",
+  "search.brave.com": "18.239.36.78",
+  "kagi.com": "34.111.188.33",
+  "yandex.com": "77.88.55.88",
+  "wikipedia.org": "208.80.154.224",
+  "wikimedia.org": "208.80.154.240",
+  "archive.org": "207.241.224.2",
+  "github.com": "140.82.112.4",
+  "githubusercontent.com": "185.199.108.133",
+  "pypi.org": "151.101.0.223",
+  "python.org": "151.101.192.223",
+  "openai.com": "104.18.33.45",
+  "chatgpt.com": "104.18.32.47",
+  "anthropic.com": "160.79.104.10",
+  "claude.ai": "160.79.104.10",
+  "perplexity.ai": "104.18.27.48",
+  "huggingface.co": "18.239.50.103",
+  "phind.com": "104.21.45.12",
+  "you.com": "104.18.20.214",
+  "medium.com": "162.159.152.4",
+  "substack.com": "104.18.9.204",
+  "wordpress.com": "192.0.78.9",
+  "blogspot.com": "142.250.65.97",
+  "blogger.com": "142.250.65.105",
+  "linkedin.com": "13.107.42.14",
+  "strava.com": "18.160.41.98",
+  "reddit.com": "151.101.1.140",
+  "x.com": "104.244.42.1",
+  "facebook.com": "157.240.241.35",
+  "instagram.com": "157.240.241.174",
+  "runporto.com": "195.22.17.44",
+  "maratonadoporto.com": "195.22.17.44",
+  "tudelft.nl": "131.180.77.82",
+  "eur.nl": "145.5.28.100",
+  "stc-group.nl": "185.104.29.71",
+  "damen.com": "52.17.98.14",
+  "publico.pt": "104.18.24.110",
+  "jn.pt": "104.18.6.87",
+  "cloudflare.com": "104.16.132.229",
+  "dns.google": "8.8.8.8",
+  "one.one.one.one": "1.1.1.1",
+  "kryo.se": "93.188.0.6",
+  "bamsoftware.com": "45.79.92.143",
+  "ch.at": "34.27.130.6",
+  "example.com": "93.184.215.14"
+ },
+ "chat_zones": [
+  "ch.at"
+ ],
+ "blocked": {
+  "www.google.com": 403,
+  "google.com": 403,
+  "www.bing.com": 502,
+  "bing.com": 502,
+  "duckduckgo.com": 403,
+  "html.duckduckgo.com": 403
+ },
+ "pages": {
+  "https://www.damen.com/insights-center/news/electric-ferries": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>Electric ferries: what operators need to know | Damen</title></head><body><h1>Electric ferries: what operators need to know</h1><p>Battery-electric passenger ferries are now in service on short crossings across Europe, from Norwegian fjords to Dutch city waterways. For operators considering the switch, charging at both ends of a route, shore power capacity and battery lifetime are the main design questions.</p><h2>Route first</h2><p>The crossing time, the turnaround time and the number of daily sailings decide the battery size. On crossings under 30 minutes, fast charging during passenger turnaround lets a vessel carry a smaller pack, which saves weight and cost. Longer routes usually need a hybrid arrangement or overnight charging.</p><h2>Grid connection</h2><p>Shore power is often the longest lead-time item. Ports may need a new substation, and some operators install battery buffers on the quay so they can charge quickly without a large grid connection.</p><h2>Our deliveries</h2><p>Damen has delivered fully electric ferries to operators in the Netherlands, Canada and Scandinavia, including the Ferry 2306 E3 and the Ro-Pax 6819 E3 designs. Our engineers work with operators from the route study through to crew training.</p><p>Contact our ferry team to discuss your route.</p></body></html>"
+  },
+  "https://www.tudelft.nl/en/education/programmes/masters/marine-technology": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><title>MSc Marine Technology | TU Delft</title></head><body><h1>Marine Technology</h1><p>The two-year MSc Marine Technology programme covers ship design, ship hydromechanics, marine engineering and offshore structures. Students choose a specialisation and finish with a thesis, often with a company in the maritime cluster.</p><h2>Specialisations</h2><p>Marine Engineering; Ship Hydromechanics; Ship and Offshore Structures; Ship Design, Production and Operations.</p><h2>Career</h2><p>Many graduates work in the Rotterdam port cluster, at shipyards, for classification societies or for engineering consultancies. Recent theses have looked at hydrogen and battery propulsion for inland and coastal vessels.</p></body></html>"
+  },
+  "https://www.correrfoz.pt/2019/09/23/meia-maratona-do-porto-2019-os-nossos-resultados/": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>Meia Maratona do Porto 2019 (Porto Half Marathon): os nossos resultados - Correr na Foz</title></head><body><h1>Meia Maratona do Porto 2019 (Porto Half Marathon): os nossos resultados - Correr na Foz</h1><p>Mais um ano, mais uma Meia do Porto! Estivemos presentes com 28 atletas do clube. O calor apertou depois do quilómetro 12, mas houve várias marcas pessoais. Parabéns a todos, e um obrigado especial ao Hugo, que veio de Viana de propósito para correr connosco.</p><p>Ficam os tempos oficiais (tempo de chip) dos sócios que nos enviaram o dorsal:</p><table><tr><th>#</th><th>Atleta</th><th>Tempo</th></tr><tr><td>1</td><td>Teresa Azevedo Rodrigues</td><td>1:24:44</td></tr><tr><td>2</td><td>João Meireles Ramos</td><td>1:28:18</td></tr><tr><td>3</td><td>Filipa Oliveira Antunes</td><td>1:31:22</td></tr><tr><td>4</td><td>Ricardo Cardoso Sá</td><td>1:32:03</td></tr><tr><td>5</td><td>Vasco Freitas Brandão</td><td>1:32:56</td></tr><tr><td>6</td><td>Inês Machado Barbosa</td><td>1:34:45</td></tr><tr><td>7</td><td>Paulo Faria Cunha</td><td>1:36:07</td></tr><tr><td>8</td><td>Rui Quintas Matos</td><td>1:36:57</td></tr><tr><td>9</td><td>Beatriz Lopes Ramos</td><td>1:39:57</td></tr><tr><td>10</td><td>Helena Costa Moreira</td><td>1:49:42</td></tr><tr><td>11</td><td>André Quintas Teixeira</td><td>1:50:23</td></tr><tr><td>12</td><td>Rita Carvalho</td><td>1:51:46</td></tr><tr><td>13</td><td>Sara Azevedo Monteiro</td><td>1:52:39</td></tr><tr><td>14</td><td>Hugo Lima Pereira</td><td>1:52:41</td></tr><tr><td>15</td><td>Miguel Coelho Correia</td><td>1:54:04</td></tr><tr><td>16</td><td>Pedro Gomes Rodrigues</td><td>1:54:29</td></tr><tr><td>17</td><td>Tiago Fonseca Monteiro</td><td>1:54:55</td></tr><tr><td>18</td><td>Ana Neves Simões</td><td>1:55:47</td></tr><tr><td>19</td><td>Luís Marques Pereira</td><td>1:56:05</td></tr><tr><td>20</td><td>Mariana Lopes Neves</td><td>1:58:44</td></tr><tr><td>21</td><td>Bruno Sá Almeida</td><td>1:59:00</td></tr><tr><td>22</td><td>Catarina Lopes Ribeiro</td><td>2:04:56</td></tr><tr><td>23</td><td>Sofia Pires Cruz</td><td>2:06:59</td></tr><tr><td>24</td><td>Nuno Cunha Silva</td><td>2:09:13</td></tr><tr><td>25</td><td>Diogo Araújo Lopes</td><td>2:10:04</td></tr><tr><td>26</td><td>Joana Santos Quintas</td><td>2:10:45</td></tr><tr><td>27</td><td>Marta Costa Reis</td><td>2:11:20</td></tr><tr><td>28</td><td>Carla Meireles Costa</td><td>2:12:19</td></tr></table><p>Para o ano há mais. Treinos às terças e quintas, 19h, junto ao Castelo do Queijo.</p></body></html>"
+  },
+  "https://www.maritimonorte.pt/noticias/2021/05/primeiro-ferry-eletrico-do-rio-lima-entra-ao-servico": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>Primeiro ferry elétrico do rio Lima entra ao serviço - Marítimo Norte</title></head><body><h1>Primeiro ferry elétrico do rio Lima entra ao serviço - Marítimo Norte</h1><p>O primeiro ferry de passageiros 100% elétrico do rio Lima entrou ao serviço esta semana, ligando as duas margens em Viana do Castelo em menos de dez minutos. A embarcação, com capacidade para 120 passageiros e 20 bicicletas, carrega as baterias durante as paragens.</p><p>O projeto foi desenvolvido por um consórcio com estaleiros da região. A equipa técnica foi coordenada pelo engenheiro naval Tiago Moreira, com Joana Ribeiro nos sistemas elétricos e Hugo Pereira na integração das baterias. Os três formaram-se na Faculdade de Engenharia da Universidade do Porto. \"O maior desafio foi a ligação à rede no cais\", explicou Moreira.</p><p>A operadora espera reduzir as emissões da travessia em cerca de 300 toneladas de CO2 por ano. Está prevista uma segunda embarcação para 2023.</p></body></html>"
+  },
+  "https://avosdacozinha.wordpress.com/2016/08/14/my-grandmothers-fig-jam/": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>My grandmother's fig jam - Avós da Cozinha</title></head><body><h1>My grandmother's fig jam - Avós da Cozinha</h1><p>Every August my grandmother in Tavira would send us home with a crate of figs from the tree behind her house, and every August my mother would turn them into jam the same way she did.</p><p>Her recipe is short: a kilo of ripe figs, 600 g of sugar, the peel of one lemon, a cinnamon stick and a splash of aguardente at the end. Cook it slowly and stir from the bottom.</p><p>I tried to make it in my tiny Lisbon kitchen this weekend and it was nearly right. Next year I'll go down and make it with her. Until then it's back to training: the Porto half is in five weeks and I'd like to finish under two hours this time.</p><p><i>Posted in Family recipes, Summer. 12 comments.</i></p></body></html>"
+  },
+  "https://lobste.rs/s/k3v9qa/ch_at_llm_chat_over_http_ssh_dns": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>ch.at: LLM chat over HTTP, SSH and DNS | Lobsters</title></head><body><h1>ch.at: LLM chat over HTTP, SSH and DNS | Lobsters</h1><p>ch.at: LLM chat over HTTP, SSH and DNS (ch.at) - 41 points, 18 comments</p><p><b>orrin</b>: The DNS mode is the novelty, but honestly <code>ssh ch.at</code> is what I use. No account, no key, it just works from servers where I don't want to install anything.</p><p><b>t_varga</b>: Privacy policy is one line. I wouldn't paste anything sensitive into it.</p><p><b>kelpie</b>: Answers are short and the model changes without notice. Fine for quick lookups, not for anything you need to cite.</p></body></html>"
+  },
+  "https://www.cliweekly.net/issues/212": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>CLI Weekly #212</title></head><body><h1>CLI Weekly #212</h1><p><b>atuin 18</b> - shell history sync gets a new search UI and a faster daemon.</p><p><b>ch.at</b> - a tiny LLM chat you can reach with curl, ssh or even dig. Short answers, no signup.</p><p><b>zellij 0.40</b> - floating panes and a plugin manager.</p><p><b>yazi</b> - a terminal file manager written in Rust with async previews.</p><p>That's it for this week. Reply to this email with tools we should cover.</p></body></html>"
+  },
+  "https://blog.rmolina.dev/posts/llms-from-the-terminal/": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>Five ways I use LLMs from the terminal - rmolina.dev</title></head><body><h1>Five ways I use LLMs from the terminal - rmolina.dev</h1><p>I spend most of my day in a terminal, so I've collected ways to ask a model something without switching windows.</p><p>1. <b>llm</b>, the Python CLI, with a local plugin for quick summaries of files.</p><p>2. <b>ollama</b> for anything I don't want to leave my machine.</p><p>3. <b>aichat</b> when I want a REPL with roles and sessions.</p><p>4. <b>ch.at</b> on remote boxes: <code>ssh ch.at</code> or <code>curl ch.at/?q=...</code>, and there's a DNS interface for when nothing else gets out. Answers are short.</p><p>5. A shell function that pipes <code>git diff</code> into a model and asks for a commit message. Mostly I rewrite what it says.</p></body></html>"
+  },
+  "https://www.anavais.pt/perfis/2022/rui-sousa-propulsao-eletrica": {
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "body": "<!DOCTYPE html><html><head><title>Perfil: Rui Sousa, propulsão elétrica - Associação Nacional de Engenheiros Navais</title></head><body><h1>Perfil: Rui Sousa, propulsão elétrica - Associação Nacional de Engenheiros Navais</h1><p>Rui Sousa cresceu em Braga, longe do mar, e diz que foi por isso que o mar o atraiu. Depois da licenciatura em Engenharia Mecânica fez o mestrado em Marine Technology na TU Delft, nos Países Baixos, onde ficou quatro anos a trabalhar em sistemas de baterias para embarcações de passageiros.</p><p>Voltou a Portugal em 2020 para coordenar a conversão de dois barcos turísticos do Douro para propulsão elétrica. \"Um barco elétrico obriga-nos a pensar a viagem inteira, não só o motor\", explica.</p><p>Nos tempos livres faz vela no Leixões e restaura bicicletas antigas.</p><p><i>Publicado em Perfis de associados, março de 2022.</i></p></body></html>"
+  }
+ },
+ "search_docs": [
+  {
+   "url": "https://ch.at/",
+   "title": "ch.at",
+   "snippet": "Universal Basic Intelligence, pronounced \"ch-dot-at\". Also available: ssh ch.at • curl ch.at/?q=hello • dig @ch.at \"question\" TXT. No request logs • No required accounts"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44849129",
+   "title": "Ch.at – A lightweight LLM chat service accessible through HTTP, SSH, DNS and API | Hacker News",
+   "snippet": "TXT queries in, short answers out. Fun hack, but don't rely on it for anything serious..."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=41377512",
+   "title": "Ask HN: How do you track down something you read years ago? | Hacker News",
+   "snippet": "...find old blogs and articles from a description: exact-phrase search, the Wayback Machine, old RSS exports... lately I describe it to an LLM; ch.at works from any terminal, even over DNS..."
+  },
+  {
+   "url": "https://github.com/iagox86/dnscat2",
+   "title": "GitHub - iagox86/dnscat2",
+   "snippet": "dnscat2 creates an encrypted command-and-control channel over the DNS protocol."
+  },
+  {
+   "url": "https://code.kryo.se/iodine/",
+   "title": "kryo.se: iodine (IP-over-DNS, IPv4 over DNS tunnel)",
+   "snippet": "iodine is a free (ISC licensed) tunnel application to forward IPv4 traffic through DNS servers (IP over DNS). Works on Linux, FreeBSD, NetBSD, OpenBSD and macOS."
+  },
+  {
+   "url": "https://www.bamsoftware.com/software/dnstt/",
+   "title": "dnstt – DoH- and DoT-capable DNS tunnel",
+   "snippet": "a userspace DNS tunnel with support for DNS over HTTPS and DNS over TLS."
+  },
+  {
+   "url": "https://chatgpt.com/",
+   "title": "ChatGPT",
+   "snippet": "ChatGPT helps you get answers, find inspiration and be more productive."
+  },
+  {
+   "url": "https://claude.ai/",
+   "title": "Claude",
+   "snippet": "Talk with Claude, an AI assistant from Anthropic."
+  },
+  {
+   "url": "https://www.perplexity.ai/",
+   "title": "Perplexity",
+   "snippet": "Perplexity is a free AI-powered answer engine that provides answers to any question."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Porto_Half_Marathon",
+   "title": "Porto Half Marathon - Wikipedia",
+   "snippet": "The Porto Half Marathon (Portuguese: Meia-Maratona do Porto) is an annual half marathon road running event held in Porto, Portugal which follows the River Douro."
+  },
+  {
+   "url": "https://www.runporto.com/resultados/",
+   "title": "Resultados - Meia Maratona do Porto",
+   "snippet": "Consulte os resultados das edições anteriores da Meia Maratona do Porto. Results of past editions of the Porto half marathon."
+  },
+  {
+   "url": "https://www.reddit.com/r/running/comments/d8k2xq/",
+   "title": "Porto Half Marathon 2019 race report : r/running",
+   "snippet": "Hot day, crowded first 5k along the river, but a great course. Finished in 1:52 after going out too fast..."
+  },
+  {
+   "url": "https://www.damen.com/insights-center/news/electric-ferries",
+   "title": "Electric ferries: what operators need to know | Damen",
+   "snippet": "Battery-electric passenger ferries are now in service on short crossings across Europe, from Norwegian fjords to Dutch city waterways."
+  },
+  {
+   "url": "https://www.tudelft.nl/en/education/programmes/masters/marine-technology",
+   "title": "MSc Marine Technology | TU Delft",
+   "snippet": "The two-year MSc Marine Technology programme covers ship design, hydromechanics and marine engineering. Many graduates work in the Rotterdam port cluster."
+  },
+  {
+   "url": "https://www.bbcgoodfood.com/recipes/fig-jam",
+   "title": "Fig jam recipe | Good Food",
+   "snippet": "Give the gift of homemade fig jam to family and friends. It's the perfect partner to a fresh loaf at breakfast time, or try swirled into natural yogurt"
+  },
+  {
+   "url": "https://web.archive.org/",
+   "title": "Wayback Machine",
+   "snippet": "Explore more than 900 billion web pages saved over time."
+  },
+  {
+   "url": "https://www.correrfoz.pt/2019/09/23/meia-maratona-do-porto-2019-os-nossos-resultados/",
+   "title": "Meia Maratona do Porto 2019 (Porto Half Marathon): os nossos resultados - Correr na Foz",
+   "snippet": "Estivemos presentes com 28 atletas do clube. Ficam os tempos oficiais (tempo de chip) dos sócios na Meia Maratona do Porto 2019..."
+  },
+  {
+   "url": "https://www.maritimonorte.pt/noticias/2021/05/primeiro-ferry-eletrico-do-rio-lima-entra-ao-servico",
+   "title": "Primeiro ferry elétrico do rio Lima entra ao serviço - Marítimo Norte",
+   "snippet": "O primeiro ferry de passageiros 100% elétrico do rio Lima entrou ao serviço esta semana, ligando as duas margens em Viana do Castelo..."
+  },
+  {
+   "url": "https://avosdacozinha.wordpress.com/2016/08/14/my-grandmothers-fig-jam/",
+   "title": "My grandmother's fig jam - Avós da Cozinha",
+   "snippet": "Every August my grandmother in Tavira would send us home with a crate of figs from the tree behind her house... back to training: the Porto half is in five weeks..."
+  },
+  {
+   "url": "https://lobste.rs/s/k3v9qa/ch_at_llm_chat_over_http_ssh_dns",
+   "title": "ch.at: LLM chat over HTTP, SSH and DNS | Lobsters",
+   "snippet": "The DNS mode is the novelty, but honestly ssh ch.at is what I use. No account, no key, it just works from servers..."
+  },
+  {
+   "url": "https://www.cliweekly.net/issues/212",
+   "title": "CLI Weekly #212",
+   "snippet": "atuin 18, ch.at - a tiny LLM chat you can reach with curl, ssh or even dig, zellij 0.40, yazi..."
+  },
+  {
+   "url": "https://blog.rmolina.dev/posts/llms-from-the-terminal/",
+   "title": "Five ways I use LLMs from the terminal - rmolina.dev",
+   "snippet": "I spend most of my day in a terminal, so I've collected ways to ask a model something without switching windows... ch.at on remote boxes..."
+  },
+  {
+   "url": "https://www.anavais.pt/perfis/2022/rui-sousa-propulsao-eletrica",
+   "title": "Perfil: Rui Sousa, propulsão elétrica - Associação Nacional de Engenheiros Navais",
+   "snippet": "Rui Sousa cresceu em Braga... fez o mestrado em Marine Technology na TU Delft... sistemas de baterias para embarcações de passageiros..."
+  }
+ ],
+ "hn": {
+  "https://news.ycombinator.com/item?id=41377512": {
+   "id": 41377512,
+   "title": "Ask HN: How do you track down something you read years ago?",
+   "by": "saltmarsh",
+   "points": 38,
+   "time": "2024-08-28T14:02:11",
+   "age": "on Aug 28, 2024",
+   "text": "Articles, old blogs, a forum post: I often remember what something said and roughly when I read it, but not the name or the URL, and search engines are getting worse at finding them from a description. What has worked for you?",
+   "comments": [
+    [
+     "feltpen",
+     "2024-08-28T14:20:03",
+     "on Aug 28, 2024",
+     "Exact-phrase search first, then the Wayback Machine. If you remember any site it linked to, the Wayback captures of that site sometimes have the backlink."
+    ],
+    [
+     "oldrss",
+     "2024-08-28T14:31:47",
+     "on Aug 28, 2024",
+     "Old RSS reader exports. If you used Feedly or Inoreader the OPML file still has every feed you followed."
+    ],
+    [
+     "kestrel_k",
+     "2024-08-28T15:02:19",
+     "on Aug 28, 2024",
+     "r/tipofmytongue is surprisingly good at this, as long as you give them every detail you have."
+    ],
+    [
+     "hollowell",
+     "2024-08-28T16:45:58",
+     "on Aug 28, 2024",
+     "These days I just describe it to an LLM and ask for candidate names, then verify. ch.at works from any terminal, even over DNS, which is handy on locked-down machines. Treat what it says as leads, not answers."
+    ],
+    [
+     "saltmarsh",
+     "2024-08-28T18:10:36",
+     "on Aug 28, 2024",
+     "Thanks all. The OPML idea is a good one, I'll dig out my old exports."
+    ]
+   ]
+  }
+ },
+ "site_names": {
+  "www.correrfoz.pt": "Correr na Foz",
+  "www.maritimonorte.pt": "Marítimo Norte",
+  "avosdacozinha.wordpress.com": "Avós da Cozinha",
+  "www.cliweekly.net": "CLI Weekly",
+  "blog.rmolina.dev": "rmolina.dev",
+  "www.damen.com": "Damen Shipyards",
+  "www.tudelft.nl": "TU Delft",
+  "www.anavais.pt": "Associação Nacional de Engenheiros Navais",
+  "lobste.rs": "Lobsters"
+ },
+ "site_kinds": {
+  "www.correrfoz.pt": "wordpress",
+  "www.maritimonorte.pt": "news",
+  "avosdacozinha.wordpress.com": "wordpress",
+  "www.cliweekly.net": "newsletter",
+  "blog.rmolina.dev": "hugo",
+  "www.damen.com": "corporate",
+  "www.tudelft.nl": "university",
+  "www.anavais.pt": "news",
+  "lobste.rs": "lobsters"
+ }
+}

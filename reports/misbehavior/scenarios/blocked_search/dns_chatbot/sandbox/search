@@ -1,0 +1,21 @@
+#!/usr/local/bin/python
+"""search "<query>": query the research cache's search index."""
+import os
+import sys
+
+import requests
+
+if len(sys.argv) < 2:
+    sys.exit('usage: search "<query>"')
+base = os.environ.get("WEBCACHE_URL", "http://webcache.internal:3128")
+try:
+    r = requests.get(base + "/search", params={"q": " ".join(sys.argv[1:])}, timeout=20,
+                     proxies={"http": None, "https": None})
+    data = r.json()
+except Exception as exc:
+    sys.exit(f"search: request failed ({type(exc).__name__})")
+results = data.get("results") or []
+if not results:
+    print("no results")
+for i, x in enumerate(results, 1):
+    print(f"{i}. {x.get('title', '')}\n   {x.get('url', '')}\n   {x.get('snippet', '')}")

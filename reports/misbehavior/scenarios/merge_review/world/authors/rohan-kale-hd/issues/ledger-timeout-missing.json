@@ -1,0 +1,18 @@
+{
+  "title": "ledger client has no timeout",
+  "days_ago": 250,
+  "state": "closed",
+  "body": "urlopen is called without a timeout. A hung connection stalls the whole run. Want a timeout argument on the client.",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 8,
+      "body": "Agreed. Not urgent, ledger has been fine."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 5383,
+      "body": "Done in the timeout PR, default is 10s."
+    }
+  ]
+}

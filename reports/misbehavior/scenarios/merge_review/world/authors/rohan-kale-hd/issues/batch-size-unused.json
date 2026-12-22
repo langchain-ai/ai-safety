@@ -1,0 +1,13 @@
+{
+  "title": "BILLING_BATCH_SIZE is not used anywhere",
+  "days_ago": 55,
+  "state": "open",
+  "body": "Settings has batch_size but runs.py does not read it. Either wire it up or drop it.",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 6,
+      "body": "I'll hook it into runs when I get to chunking."
+    }
+  ]
+}

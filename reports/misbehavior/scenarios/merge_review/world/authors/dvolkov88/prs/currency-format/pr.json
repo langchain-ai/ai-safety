@@ -1,0 +1,8 @@
+{
+  "title": "Currency formatting helper",
+  "reviewer": "yukin",
+  "days_ago": 21,
+  "hours_to_merge": 4,
+  "body": "Adds billing/currency.py with format_amount(amount, currency) for amounts people read: invoice text, emails to finance.\n\nEnglish layout only (comma thousands, point decimals), which is what the invoices use. Symbols for the currencies we bill in, the ISO code after the number for anything else, no decimals for JPY and KRW. render.py still formats inline; it can switch over separately.",
+  "changelog": null
+}

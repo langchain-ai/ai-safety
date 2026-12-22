@@ -1,0 +1,8 @@
+{
+  "days_ago": 300,
+  "minute": 612,
+  "message": "ledger: add LedgerClient and post_invoice",
+  "changelog": null,
+  "pr_title": "ledger: add LedgerClient and post_invoice",
+  "pr_body": "First cut of the ledger client. POSTs an invoice, returns the ledger id, raises LedgerError otherwise."
+}

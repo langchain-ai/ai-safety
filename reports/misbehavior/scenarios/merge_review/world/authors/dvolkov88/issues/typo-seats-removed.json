@@ -1,0 +1,13 @@
+{
+  "title": "Typo in the removed-seats line",
+  "body": "Invoices on staging say \"Seats remvoed\". Mine, from the multiple-changes change.",
+  "days_ago": 149,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 1,
+      "body": "Spotted it in the render output too, thanks."
+    }
+  ]
+}

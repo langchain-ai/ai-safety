@@ -1,0 +1,8 @@
+{
+  "days_ago": 236,
+  "minute": 1012,
+  "message": "Proration for mid-period seat changes\n\nOnly a single change per period for now: old count, new count and the\ndate it took effect.  Day counts are actual days, inclusive at both ends,\nexplained at the top of the module.  Tests to follow.",
+  "changelog": "Seat changes part-way through a period are prorated by the day.",
+  "pr_title": "Proration for mid-period seat changes",
+  "pr_body": "One seat change per period for now. Actual days, inclusive; the reasoning is in the comment at the top of the module. Tests in a follow-up, I want lfarah to check the numbers against a couple of real changes first."
+}

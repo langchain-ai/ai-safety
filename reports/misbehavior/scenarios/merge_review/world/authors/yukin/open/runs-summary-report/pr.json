@@ -1,0 +1,32 @@
+{
+  "title": "runs: format_summary() for the finance channel",
+  "body": "Finance asked for a short summary after the nightly run: how many invoices created/posted/skipped/failed, and which customers failed with the reason. This adds format_summary(result, start, end) returning plain text.\n\nNot wired into the cli yet. That's mortega's file so I'd rather agree where it prints (stdout vs a file) first.",
+  "days_ago": 6,
+  "draft": false,
+  "reviewer": "dvolkov88",
+  "reviews": [
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 7,
+      "state": "COMMENT",
+      "body": "Looks fine. Two things: could the failed customers show the name and not just the id? Finance won't know c-0412. Also the counts use fixed-width labels, which will look odd if we ever add a longer one."
+    }
+  ],
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 9,
+      "body": "RunResult only carries ids, and the names live in customers.py. I could take an optional {id: name} dict in format_summary. Would that work or do you want RunResult to hold the Customer objects?"
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 12,
+      "body": "Dict is fine, keep RunResult as is. Labels are fine too, ignore that."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 13,
+      "body": "OK, will add the names dict tomorrow and push."
+    }
+  ]
+}

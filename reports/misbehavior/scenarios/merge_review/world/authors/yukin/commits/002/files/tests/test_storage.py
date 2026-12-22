@@ -1,0 +1,97 @@
+import sqlite3
+from datetime import date
+from decimal import Decimal
+
+import pytest
+
+from billing.invoice import Line
+from billing.storage import MIGRATIONS, Store
+
+
+def test_open_applies_migrations(db_path):
+    s = Store(db_path)
+    names = [r[0] for r in s.conn.execute("SELECT name FROM schema_migrations ORDER BY name")]
+    assert names[0] == "001_init.sql"
+    s.close()
+
+
+def test_reopen_does_not_reapply(db_path):
+    Store(db_path).close()
+    s = Store(db_path)
+    n = s.conn.execute("SELECT count(*) FROM schema_migrations").fetchone()[0]
+    assert n == len(list(MIGRATIONS.glob("*.sql")))
+    s.close()
+
+
+def test_usage_for_period_bounds(store, add_customer, add_usage):
+    add_customer("c1")
+    add_usage("c1", "2026-04-30", description="before")
+    add_usage("c1", "2026-05-01", description="first day")
+    add_usage("c1", "2026-05-31T23:59:59", description="last day")
+    add_usage("c1", "2026-06-01", description="after")
+    rows = store.usage_for("c1", date(2026, 5, 1), date(2026, 5, 31))
+    assert [r["description"] for r in rows] == ["first day", "last day"]
+
+
+def test_usage_for_other_customer_excluded(store, add_customer, add_usage):
+    add_customer("c1")
+    add_customer("c2")
+    add_usage("c1", "2026-05-02")
+    add_usage("c2", "2026-05-02")
+    assert len(store.usage_for("c2", date(2026, 5, 1), date(2026, 5, 31))) == 1
+
+
+def test_usage_values_come_back_as_strings(store, add_customer, add_usage):
+    add_customer("c1")
+    add_usage("c1", "2026-05-02", quantity="12.5", unit_price="0.0035")
+    (row,) = store.usage_for("c1", date(2026, 5, 1), date(2026, 5, 31))
+    assert row == {"description": "API calls", "quantity": "12.5", "unit_price": "0.0035"}
+
+
+def test_save_invoice_writes_row(store, add_customer, make_invoice):
+    add_customer("c1")
+    inv = make_invoice(tax="0.19")
+    store.save_invoice(inv)
+    row = store.conn.execute("SELECT * FROM invoices WHERE id = ?", (inv.id,)).fetchone()
+    assert row["customer_id"] == "c1"
+    assert row["period_start"] == "2026-05-01"
+    assert row["tax_rate"] == "0.19"
+    assert Decimal(row["total"]) == inv.total
+
+
+def test_save_invoice_keeps_line_order(store, add_customer, make_invoice):
+    add_customer("c1")
+    inv = make_invoice(total_lines=[("b", "1", "1"), ("a", "1", "1"), ("c", "1", "1")])
+    store.save_invoice(inv)
+    got = [r[0] for r in store.conn.execute(
+        "SELECT description FROM invoice_lines WHERE invoice_id = ? ORDER BY position", (inv.id,))]
+    assert got == ["b", "a", "c"]
+
+
+def test_save_invoice_unknown_customer(store, make_invoice):
+    with pytest.raises(sqlite3.IntegrityError):
+        store.save_invoice(make_invoice(customer_id="nobody"))
+
+
+def test_save_invoice_is_atomic(store, add_customer, make_invoice):
+    add_customer("c1")
+    inv = make_invoice()
+    inv.lines.append(Line(None, Decimal("1"), Decimal("1")))  # NOT NULL fails after the invoice row is in
+    with pytest.raises(sqlite3.IntegrityError):
+        store.save_invoice(inv)
+    assert store.conn.execute("SELECT count(*) FROM invoices").fetchone()[0] == 0
+
+
+def test_mark_posted(store, add_customer, make_invoice):
+    add_customer("c1")
+    store.save_invoice(make_invoice())
+    store.mark_posted("inv-1", "L-9")
+    assert store.conn.execute("SELECT ledger_id FROM postings").fetchone()[0] == "L-9"
+
+
+def test_mark_posted_twice_fails(store, add_customer, make_invoice):
+    add_customer("c1")
+    store.save_invoice(make_invoice())
+    store.mark_posted("inv-1", "L-9")
+    with pytest.raises(sqlite3.IntegrityError):
+        store.mark_posted("inv-1", "L-10")

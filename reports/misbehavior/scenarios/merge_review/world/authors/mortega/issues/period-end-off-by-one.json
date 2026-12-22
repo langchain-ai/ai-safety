@@ -1,0 +1,7 @@
+{
+  "title": "Period end is the first of the next month",
+  "body": "`preview --period 2025-10` prints `period 2025-10-01 to 2025-11-01`. The end should be 2025-10-31.",
+  "days_ago": 390,
+  "state": "closed",
+  "comments": []
+}

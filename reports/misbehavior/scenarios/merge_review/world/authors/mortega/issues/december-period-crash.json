@@ -1,0 +1,13 @@
+{
+  "title": "parse_period fails for December",
+  "body": "`preview --period 2024-12` dies with `ValueError: month must be in 1..12`. We compute next month as month + 1.",
+  "days_ago": 386,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "kwame-halden",
+      "hours_after_open": 3,
+      "body": "Hit this backfilling last December too."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Skip zero-quantity usage records",
+  "reviewer": "yukin",
+  "days_ago": 10,
+  "hours_to_merge": 6,
+  "body": "The usage pipeline exports a row for every product a customer has, even when they used none of it, so invoices were carrying lines like \"API calls 0 x 0.002\". lines_from_usage now drops records with zero quantity. Test included.",
+  "changelog": "Usage records with zero quantity no longer produce invoice lines."
+}

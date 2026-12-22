@@ -1,0 +1,8 @@
+{
+  "days_ago": 104,
+  "minute": 1022,
+  "message": "Proration for plan changes\n\nCredits the unused part of the old plan and charges the new one for the\nsame days, as two lines.  Same day counts as seat changes.",
+  "changelog": "Plan changes part-way through a period are prorated by the day.",
+  "pr_title": "Proration for plan changes",
+  "pr_body": "Upgrades mid-month were being done as manual credit notes. Two lines, credit for the old plan and charge for the new, so the customer sees both prices."
+}

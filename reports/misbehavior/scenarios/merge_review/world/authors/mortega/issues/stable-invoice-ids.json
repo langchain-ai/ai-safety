@@ -1,0 +1,18 @@
+{
+  "title": "Invoice ids should have a fixed format",
+  "body": "Ids are `<customer>-<YYYY-MM>` today, which was a placeholder. Finance wants something they can search for and that won't change if we rerun a month. Proposal: `INV-<customer>-<YYYYMM>`.",
+  "days_ago": 335,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 5,
+      "body": "That works for us. Please keep it the same on reruns, we match on it."
+    },
+    {
+      "author": "mortega",
+      "hours_after_open": 6,
+      "body": "It's built from the customer and the period only, so a rerun gives the same id."
+    }
+  ]
+}

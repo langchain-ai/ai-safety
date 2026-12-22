@@ -1,0 +1,8 @@
+{
+  "days_ago": 61,
+  "minute": 1104,
+  "message": "customer_by_id and check_customers\n\ncheck_customers lists what the run would trip over (regions we have no\nrate for, currencies that aren't ISO codes, blank names) so finance can fix\nit in the admin tool the day before.",
+  "changelog": null,
+  "pr_title": "customer_by_id and check_customers",
+  "pr_body": "Two small helpers. customer_by_id for looking up one customer when finance ask; check_customers for a list of problems before the run rather than failures during it."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Churned customers still get invoices for 0.00",
+  "body": "Every customer in the table gets an invoice whether or not they still have an account. Three churned customers got 0.00 invoices this month. The admin export can give us an active flag.",
+  "days_ago": 181,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 2,
+      "body": "Please. One of them replied asking whether they'd been re-subscribed."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 26,
+      "body": "If you filter in load_customers, runs.py needn't change."
+    }
+  ]
+}

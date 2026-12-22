@@ -1,0 +1,18 @@
+{
+  "title": "Backdated seat changes charged for more than the period",
+  "body": "A seat change dated 28 October showed on a November invoice as \"(33 of 30 days)\". It was entered in the admin tool late and backdated. The customer paid more than the full seat price for November for that seat.",
+  "days_ago": 43,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 3,
+      "body": "Tallis Print. I'll do a credit note for the difference; can you make sure December is right?"
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 48,
+      "body": "Fixed. Changes before the period now count from its first day."
+    }
+  ]
+}

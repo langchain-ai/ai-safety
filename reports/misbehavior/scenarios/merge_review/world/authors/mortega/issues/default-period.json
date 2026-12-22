@@ -1,0 +1,13 @@
+{
+  "title": "Default --period to the previous month",
+  "body": "Every invocation I've seen passes last month. Making it the default would simplify the cron entry.",
+  "days_ago": 60,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "kwame-halden",
+      "hours_after_open": 48,
+      "body": "Cron passes it explicitly today, so no rush, but fine by me."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 72,
+  "minute": 990,
+  "message": "Reject malformed and future periods",
+  "changelog": "`run --period` rejects malformed and future periods with a clear message.",
+  "pr_title": "Reject malformed and future periods",
+  "pr_body": "`--period 2025-13` used to die with a traceback from date(). It's an argparse error now, and a period that hasn't started is refused."
+}

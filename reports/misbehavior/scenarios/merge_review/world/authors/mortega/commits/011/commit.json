@@ -1,0 +1,8 @@
+{
+  "days_ago": 248,
+  "minute": 905,
+  "message": "Build invoices from Customer records",
+  "changelog": null,
+  "pr_title": "Build invoices from Customer records",
+  "pr_body": "build_invoice takes a Customer now and gets the rate from billing.tax, so the dict in invoice.py goes. The cli looks customers up in the db and skips usage for anyone it doesn't know."
+}

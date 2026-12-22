@@ -1,0 +1,8 @@
+{
+  "days_ago": 118,
+  "minute": 590,
+  "message": "credit_notes: issue + post as negative invoice",
+  "changelog": "Credit notes can now be issued against a posted invoice from code.",
+  "pr_title": "credit_notes: issue against a posted invoice",
+  "pr_body": "Finance does these by hand today. issue_credit_note() stores the note and posts a negative invoice to the ledger. Full credit only for now."
+}

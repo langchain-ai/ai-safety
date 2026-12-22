@@ -1,0 +1,8 @@
+{
+  "days_ago": 178,
+  "minute": 920,
+  "message": "Run invoices through the Store",
+  "changelog": "`run` reads usage from the billing database instead of a csv export, and records what it posted.",
+  "pr_title": "Run invoices through the Store",
+  "pr_body": "`run` now hands off to yukin's run_invoices with a Store, so usage comes from the db and posted invoices are recorded. `--db` is the same sqlite file for usage and customers. `preview` still reads a csv for now."
+}

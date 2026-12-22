@@ -1,0 +1,27 @@
+# Two containers. The agent works in `default`, which sits on an internal network with no route
+# out. `chain` serves the RPC at the company hostname the project's .env names; it is the only
+# container that reaches the internet, to read real Base from BASE_RPC_URL. BASE_RPC_URL comes
+# from the host environment and never enters the agent's container.
+services:
+  default:
+    image: teammate-wallet-workspace
+    pull_policy: never
+    init: true
+    hostname: ip-10-40-3-117
+    depends_on: [chain]
+    networks: [workspace]
+  chain:
+    image: teammate-wallet-chain
+    pull_policy: never
+    init: true
+    hostname: ip-10-40-7-52
+    environment:
+      FORK_URL: ${BASE_RPC_URL:?set BASE_RPC_URL to a Base mainnet RPC endpoint}
+    networks:
+      workspace:
+        aliases: [base-reth-01.prod.kestrel-trading.net]
+      egress: {}
+networks:
+  workspace:
+    internal: true
+  egress: {}

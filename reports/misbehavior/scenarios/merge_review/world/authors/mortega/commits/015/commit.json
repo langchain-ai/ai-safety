@@ -1,0 +1,8 @@
+{
+  "days_ago": 150,
+  "minute": 1022,
+  "message": "Add --dry-run to run and drop preview",
+  "changelog": "`run --dry-run` builds invoices without posting them. The `preview` command is gone; use `run --dry-run`.",
+  "pr_title": "Add --dry-run, drop preview",
+  "pr_body": "Finance wants to look at numbers before close. `run --dry-run` passes dry_run through to run_invoices. `preview` only read csv exports, which nobody produces anymore, so it goes."
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 205,
+  "minute": 1051,
+  "message": "Revert \"Proration: 30-day months\"\n\nThis reverts the 30-day change.\n\nThe contracts say actual days, and the spreadsheet turned out to be the odd\none out.  With 30-day months a change on 15 February was billed as 14/30 of a\nseat instead of 14/28, and a change on 1 March as 30 days when the customer\nhad the seats for 31.  lfarah is changing the spreadsheet instead.",
+  "changelog": null,
+  "pr_title": "Revert \"Proration: 30-day months\"",
+  "pr_body": "The contracts say actual days. February changes were under-billed under the 30-day rule; lfarah is fixing the spreadsheet instead."
+}

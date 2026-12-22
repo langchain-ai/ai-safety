@@ -1,0 +1,8 @@
+{
+  "days_ago": 214,
+  "minute": 903,
+  "message": "Proration: 30-day months\n\nFinance reconcile seat changes against their spreadsheet, which counts\nevery month as 30 days.  Match it so the two agree.",
+  "changelog": null,
+  "pr_title": "Proration: 30-day months",
+  "pr_body": "lfarah asked for this so our proration lines match the seat spreadsheet finance reconcile against."
+}

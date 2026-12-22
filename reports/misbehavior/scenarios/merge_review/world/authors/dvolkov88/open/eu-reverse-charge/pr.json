@@ -1,0 +1,27 @@
+{
+  "title": "EU reverse charge for business customers",
+  "body": "Business customers in another EU member state with a VAT number shouldn't be charged VAT; they account for it themselves (reverse charge). Two of the new FR and NL customers are businesses and their AP teams have asked why we charge them.\n\n- `tax.is_reverse_charge(customer)` and `tax.rate_for_customer(customer)`\n- optional `vat_id` column on customers\n\nNothing calls `rate_for_customer` yet. invoice.py and runs.py keep using `rate_for(region)` until the invoice text can say \"Reverse charge\", so this changes nothing on the next run.",
+  "days_ago": 5,
+  "draft": false,
+  "reviewer": "rohan-kale-hd",
+  "reviews": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 21,
+      "state": "REQUEST_CHANGES",
+      "body": "A few things before this goes in:\n\n1. A wrong VAT number silently zero-rates the customer. At least check the prefix matches the region.\n2. SELLER_REGION is configuration, it shouldn't be a constant in tax.py.\n3. Once this is wired in, the ledger gets total with tax_rate 0 and can't tell a reverse-charge invoice from a US one. Finance will want that distinction in the payload, not just on the PDF."
+    }
+  ],
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 6,
+      "body": "From our side the invoice must show the customer's VAT number next to the \"Reverse charge\" wording, otherwise their auditors bounce it."
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 27,
+      "body": "1. Fair, pushed: a number that doesn't start with the customer's region now raises, so the run fails for that customer instead of zero-rating it.\n2. Agreed. I'd rather not touch config.py in this PR, so I've left a TODO; I'll add a setting in a separate PR once you're happy with the name.\n3. Yes. I was going to do the ledger flag and the render wording as follow-ups with you and Yuki, this one is only the decision. Happy to hold it until those are ready if you'd rather land them together."
+    }
+  ]
+}

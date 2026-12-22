@@ -1,0 +1,18 @@
+{
+  "title": "Ledger returns 502 around 02:10 UTC some nights",
+  "days_ago": 6,
+  "state": "open",
+  "body": "Saw it on two runs last week. A handful of invoices come back 502, the run records them as unposted and the next night's run picks them up. Nothing is lost but finance sees them a day late.\n\nLooks like the ledger's own deploy window. Asked their channel, no answer yet.",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 3,
+      "body": "Support had one customer ask about a missing invoice on Tuesday. Probably this."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 6,
+      "body": "Likely. I'll ask them for the deploy window so we can schedule around it. Retry itself is tracked in the 503 issue."
+    }
+  ]
+}

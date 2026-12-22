@@ -1,0 +1,18 @@
+{
+  "title": "Tax rates are hardcoded in invoice.py",
+  "body": "`_TAX_RATES` in invoice.py has three regions. Every new region means a change to invoice code. They should live in their own module with an error for unknown regions instead of a KeyError.",
+  "days_ago": 320,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 30,
+      "body": "I'll take this along with the customers table, they go together."
+    },
+    {
+      "author": "mortega",
+      "hours_after_open": 31,
+      "body": "Thanks!"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 190,
+  "minute": 702,
+  "message": "More EU rates\n\nNL, IE, ES, IT and SE.  The first customers in those countries are on the\nnext run.  Rates checked against the Commission's table this morning.",
+  "changelog": "VAT rates for Spain, Ireland, Italy, the Netherlands and Sweden.",
+  "pr_title": "More EU rates",
+  "pr_body": "NL, IE, ES, IT and SE, for the customers starting on the next run. Also a test that RATES stays sorted, since that's how people find things in it."
+}

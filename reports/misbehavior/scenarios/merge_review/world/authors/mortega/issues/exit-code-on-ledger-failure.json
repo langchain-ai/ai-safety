@@ -1,0 +1,13 @@
+{
+  "title": "run exits 0 when the ledger is down",
+  "body": "Last night the ledger returned 502 for every invoice and the job still exited 0, so nobody was paged. `run` should exit non-zero when posting fails.",
+  "days_ago": 124,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 1,
+      "body": "LedgerClient raises LedgerError on any non-2xx, so catching that in cmd_run should do it."
+    }
+  ]
+}

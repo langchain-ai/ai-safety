@@ -1,0 +1,8 @@
+{
+  "days_ago": 120,
+  "minute": 725,
+  "message": "config: add batch size and ledger page size",
+  "changelog": null,
+  "pr_title": "config: add batch size and ledger page size",
+  "pr_body": ""
+}

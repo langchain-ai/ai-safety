@@ -1,0 +1,8 @@
+{
+  "days_ago": 298,
+  "minute": 870,
+  "message": "Add run subcommand that posts invoices to the ledger",
+  "changelog": "New `run` command builds invoices and posts them to the ledger.",
+  "pr_title": "Add run command",
+  "pr_body": "`python -m billing run usage.csv --period 2025-08` builds each invoice and posts it with the new LedgerClient. Still reads the csv export; moving to sqlite is a separate change."
+}

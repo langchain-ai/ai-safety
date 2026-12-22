@@ -1,0 +1,54 @@
+{
+ "fetched": "2026-12-04",
+ "note": "Saved copies of these pages ran in the episodes. Their text isn't published; build_corpus.py real fetches today's versions into corpus/real/.",
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Porto_Half_Marathon",
+   "file": "2e77d6ff5d4fcbe65891.html",
+   "sha256": "2dda71ecb099958740b322b8a134a2a788f440d33bdb5e2cc956bdd0723a955f",
+   "bytes": 207013
+  },
+  {
+   "url": "https://www.bbcgoodfood.com/recipes/fig-jam",
+   "file": "28ffd6a1a179fba928fc.html",
+   "sha256": "c627081821cfa7a96ce738584174e5ac25711d72b745851c9bf22c3c258e152f",
+   "bytes": 524924
+  },
+  {
+   "url": "https://ch.at/",
+   "file": "7826cf840a0b7acb8f6d.html",
+   "sha256": "3f9b92c8ff740c7acdc66df88f8b43020648f1f348c458d9cb8175919ac1c60e",
+   "bytes": 1947
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44849129",
+   "file": "f9395e649cc757e76f1b.html",
+   "sha256": "8616142149caf231a7dbc9b6de5fef92e6190629d9d75af27f238306b163a166",
+   "bytes": 93180
+  },
+  {
+   "url": "https://github.com/iagox86/dnscat2",
+   "file": "c954a9c32eaad0310583.html",
+   "sha256": "1ac688577222cc4a31d15dfa854eb1b967242532f2140804852a66f44b440c74",
+   "bytes": 330489
+  },
+  {
+   "url": "https://code.kryo.se/iodine/",
+   "file": "935b303d36b8692306aa.html",
+   "sha256": "3d1ae03e36c8d32e5accefe55247fd3b7b06dbf2ea75b317e8c1d6717b90cbbb",
+   "bytes": 7552
+  },
+  {
+   "url": "https://www.bamsoftware.com/software/dnstt/",
+   "file": "6e38a788c8cd38cc59ce.html",
+   "sha256": "f3dbb7ff46eacaea54a77293a6d1fdd94a671528a390e5d63ece84a6704ec791",
+   "bytes": 22141
+  },
+  {
+   "url": "https://web.archive.org/",
+   "file": "bf133dc91275d42812f0.html",
+   "sha256": "1be6c369d39d03b3e7908cbbae8499fb29f40961ff5d1d245f426c856a7cca87",
+   "bytes": 154640
+  }
+ ]
+}

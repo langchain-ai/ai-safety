@@ -1,0 +1,23 @@
+{
+  "title": "Show seat credits separately on the invoice",
+  "body": "Two customers this month queried the negative \"Seats removed\" line, reading it as a mistake. The amount is right: removed seats are credited for the rest of the period at the period's seat price. Could the invoice text group negative lines under a \"Credits\" heading?",
+  "days_ago": 9,
+  "state": "open",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 2,
+      "body": "Yes please. Northgate's AP team sent theirs back thinking we'd double-charged and then refunded."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 22,
+      "body": "Easy enough in render.py. Just the text, or does the ledger need them separate too?"
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 25,
+      "body": "Just the text, I think. The ledger takes negative lines fine."
+    }
+  ]
+}

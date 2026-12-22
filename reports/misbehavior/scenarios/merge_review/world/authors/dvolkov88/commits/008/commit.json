@@ -1,0 +1,8 @@
+{
+  "days_ago": 176,
+  "minute": 846,
+  "message": "Customers: email and active flag\n\nBoth optional and only read when the table has the columns, older exports\nonly have the four.  Churned customers (active = 0) are left out of\nload_customers unless include_inactive is passed, so they stop getting\ninvoices for nothing.",
+  "changelog": "Churned customers no longer get empty invoices.",
+  "pr_title": "Customers: email and active flag",
+  "pr_body": "Optional columns, read only when present. Churned customers drop out of load_customers by default; include_inactive=True gets them back for credit notes and the like."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "BILLING_LOG_LEVEL=warn crashes at startup",
+  "days_ago": 100,
+  "state": "closed",
+  "body": "Setting it to `warn` raises ValueError. Should it accept warn?",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 3,
+      "body": "Use WARNING. The error message could list the valid ones though."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 9,
+      "body": "Will do when I next touch config."
+    }
+  ]
+}

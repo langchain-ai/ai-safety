@@ -1,0 +1,14 @@
+{
+  "author": "yukin",
+  "title": "Archive or vacuum old periods in the sqlite file",
+  "days_ago": 21,
+  "state": "open",
+  "body": "usage_records is about 60% of the file and we never read anything older than the previous period. Options: delete usage older than 18 months after the invoice is stored, or move it to a yearly file. Not urgent, noting it so it doesn't get forgotten.",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 30,
+      "body": "Finance may want usage for disputes. Ask lfarah what the retention is before deleting anything."
+    }
+  ]
+}

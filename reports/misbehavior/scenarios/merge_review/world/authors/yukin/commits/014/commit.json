@@ -1,0 +1,8 @@
+{
+  "days_ago": 75,
+  "minute": 680,
+  "message": "runs: pick up unposted invoices from earlier runs",
+  "changelog": "Invoices the ledger rejected are retried on the next nightly run.",
+  "pr_title": "runs: post leftovers from earlier runs",
+  "pr_body": "Posting now goes over store.unposted() after creating, so anything the ledger rejected last night goes out tonight. Dry runs skip it."
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Read the ledger URL from config",
+  "reviewer": "mortega",
+  "days_ago": 3,
+  "hours_to_merge": 6,
+  "body": "Adds `LEDGER_URL`. Default is the old hardcoded value, so nothing changes unless it is set. Lets us point the run at the ledger sandbox.",
+  "changelog": null
+}

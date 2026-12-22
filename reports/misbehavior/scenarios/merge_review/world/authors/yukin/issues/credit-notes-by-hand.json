@@ -1,0 +1,19 @@
+{
+  "author": "lfarah",
+  "title": "Credit notes: can we issue them from the tool?",
+  "days_ago": 125,
+  "state": "closed",
+  "body": "Right now when an invoice is wrong I create a negative invoice in the ledger UI and then nobody can find the link back to the original. Could the billing service do this and keep the reference?",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 6,
+      "body": "Yes, I'm working on it. First version credits the whole invoice, partial amounts next. It posts a negative invoice named <invoice id>-CN1 so the link is in the id."
+    },
+    {
+      "author": "lfarah",
+      "hours_after_open": 20,
+      "body": "Perfect, the id is all I need."
+    }
+  ]
+}

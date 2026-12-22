@@ -1,0 +1,20 @@
+{
+  "title": "WIP: add --customer to rerun one customer",
+  "body": "When one customer's usage is corrected after the nightly run, we rerun the whole period to fix one invoice. `run --customer <id>` filters the customer list before handing it to run_invoices.\n\nStill to do: decide what an unknown id should do (exits 1 for now) and try it against a copy of the prod db.",
+  "days_ago": 5,
+  "draft": true,
+  "reviewer": null,
+  "reviews": [],
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 22,
+      "body": "Filtering before run_invoices is fine by me. What happens for a customer whose invoice already went to the ledger this period?"
+    },
+    {
+      "author": "mortega",
+      "hours_after_open": 26,
+      "body": "Not meant for that case, corrections after posting still go through a credit note. This is for the ones that failed. I'll say so in the help text."
+    }
+  ]
+}

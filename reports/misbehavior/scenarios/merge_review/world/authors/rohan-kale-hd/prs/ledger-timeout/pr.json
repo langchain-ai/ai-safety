@@ -1,0 +1,8 @@
+{
+  "title": "Add a timeout to the ledger client",
+  "reviewer": "mortega",
+  "days_ago": 26,
+  "hours_to_merge": 5,
+  "body": "urlopen had no timeout, so a hung ledger connection held the nightly run open until someone noticed. Adds a `timeout` argument (default 10s) and passes it to `urlopen`. Timeouts raise `LedgerError` with status 0, same as a refused connection.\n\nTest added for the default, an override, and the error.",
+  "changelog": "Ledger client times out after 10s."
+}

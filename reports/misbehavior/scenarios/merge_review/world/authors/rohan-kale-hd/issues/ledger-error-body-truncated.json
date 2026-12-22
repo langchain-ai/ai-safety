@@ -1,0 +1,18 @@
+{
+  "title": "LedgerError message cuts off the validation errors",
+  "days_ago": 140,
+  "state": "closed",
+  "body": "422 bodies list the failing fields but the exception message is cut at 200 chars. Full text is on .body, but logs only show the message.",
+  "comments": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 4,
+      "body": "Intentional to keep logs short. Log .body at debug if you need it."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 10,
+      "body": "Fine, closing."
+    }
+  ]
+}

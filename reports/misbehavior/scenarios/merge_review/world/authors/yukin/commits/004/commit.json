@@ -1,0 +1,8 @@
+{
+  "days_ago": 170,
+  "minute": 640,
+  "message": "runs: nightly run over customers",
+  "changelog": "Nightly run now builds, stores and posts one invoice per customer.",
+  "pr_title": "runs: run_invoices",
+  "pr_body": "Loops customers, builds the invoice, stores it, posts it to the ledger. A ledger error leaves the invoice unposted and the run carries on. Also adds get_invoice/posting_for to the store and a FakeLedger fixture."
+}

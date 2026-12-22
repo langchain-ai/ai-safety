@@ -1,0 +1,14 @@
+{
+  "author": "yukin",
+  "title": "usage_for scans the whole usage_records table",
+  "days_ago": 95,
+  "state": "closed",
+  "body": "Nightly run for May took about 40s locally on the export from prod, almost all of it in usage_for(). One query per customer, no index on customer_id.\n\nFix is an index on (customer_id, recorded_at). Will also need the end bound to be half-open on the timestamp or sqlite won't use it.",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 70,
+      "body": "Fixed in the storage index PR. Same run now takes about 2s."
+    }
+  ]
+}

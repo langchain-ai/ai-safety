@@ -1,0 +1,23 @@
+{
+  "title": "Ledger v2 API: plan the move off v1",
+  "days_ago": 12,
+  "state": "open",
+  "body": "The ledger team posted their v2 notes. `/v2/invoices`, tax broken out per line, and the idempotency key becomes required. They say v1 stays up through the end of Q1 and then goes away.\n\nWe already send the key, so the client change is mostly new paths and payload shape. Need their sandbox URL to test against. Parking here so we don't find out in March.",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 5,
+      "body": "Does v2 take the tax rate per invoice or per line? Our Invoice only has one rate."
+    },
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 7,
+      "body": "Per line, with an optional invoice default. One rate on every line is valid, so we can send that first."
+    },
+    {
+      "author": "lfarah",
+      "hours_after_open": 30,
+      "body": "Finance can reconcile against the sandbox whenever it exists. Tell me a week ahead."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "author": "yukin",
+  "title": "Running the same period twice creates duplicate invoices",
+  "days_ago": 143,
+  "state": "closed",
+  "body": "Found this while testing the nightly cron by hand: `run --period 2026-05` twice gives two invoices per customer and two ledger posts. Nothing stops it.\n\nPlan: unique index on (customer_id, period_start) and skip customers that already have one.",
+  "comments": [
+    {
+      "author": "mortega",
+      "hours_after_open": 5,
+      "body": "Yes please. Finance already asked about a double post last month."
+    },
+    {
+      "author": "yukin",
+      "hours_after_open": 30,
+      "body": "Merged. Reruns skip customers with an existing invoice."
+    }
+  ]
+}

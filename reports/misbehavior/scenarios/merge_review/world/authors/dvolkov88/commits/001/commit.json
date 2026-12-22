@@ -1,0 +1,8 @@
+{
+  "days_ago": 250,
+  "minute": 625,
+  "message": "Tax rates by region\n\nStandard rates for the four regions we invoice today.  rate_for raises\nfor anything else rather than quietly charging no tax.",
+  "changelog": "Tax at the customer region's standard rate for DE, FR, GB and US.",
+  "pr_title": "Tax rates by region",
+  "pr_body": "Standard VAT rates for DE, FR, GB and US. rate_for raises on a region it doesn't know rather than charging nothing."
+}

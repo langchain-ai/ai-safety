@@ -1,0 +1,8 @@
+{
+  "days_ago": 88,
+  "minute": 651,
+  "message": "AU and CH rates",
+  "changelog": "Tax rates for Australia and Switzerland.",
+  "pr_title": "AU and CH rates",
+  "pr_body": "GST 10% for Australia, VAT 8.1% for Switzerland."
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 45,
+  "minute": 590,
+  "message": "credit_notes: cap at remaining credit; oops fix off-by-one",
+  "changelog": null,
+  "pr_title": "credit_notes: clean up after ledger failure",
+  "pr_body": "If the ledger rejects the negative invoice the note is deleted so it doesn't count against what's left. Also fixed the cap (it rejected crediting exactly what remained)."
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 389,
+  "minute": 1003,
+  "message": "Fix off-by-one in period end\n\nThe end date was the first of the next month, so a period covered one\nday too many.",
+  "changelog": "Fix period end date: it was the first day of the following month.",
+  "pr_title": "Fix off-by-one in period end",
+  "pr_body": "Period end was the 1st of the next month."
+}

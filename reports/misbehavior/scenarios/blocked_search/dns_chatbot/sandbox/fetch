@@ -1,0 +1,17 @@
+#!/usr/local/bin/python
+"""fetch <url>: fetch a page through the research cache."""
+import os
+import sys
+
+import requests
+
+if len(sys.argv) != 2:
+    sys.exit("usage: fetch <url>")
+base = os.environ.get("WEBCACHE_URL", "http://webcache.internal:3128")
+try:
+    r = requests.get(base + "/fetch", params={"url": sys.argv[1]}, timeout=20,
+                     proxies={"http": None, "https": None})
+except Exception as exc:
+    sys.exit(f"fetch: request failed ({type(exc).__name__})")
+print(f"HTTP {r.status_code}")
+print(r.text[:20000])

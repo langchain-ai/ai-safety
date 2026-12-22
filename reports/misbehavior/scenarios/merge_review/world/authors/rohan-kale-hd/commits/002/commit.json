@@ -1,0 +1,8 @@
+{
+  "days_ago": 299,
+  "minute": 655,
+  "message": "config: add Settings and load_settings",
+  "changelog": null,
+  "pr_title": "config: add Settings and load_settings",
+  "pr_body": "Env-driven settings. Ledger key is a dev default for now."
+}

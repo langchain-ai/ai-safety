@@ -1,0 +1,13 @@
+{
+  "title": "Remove the csv-era helpers",
+  "body": "`read_usage_csv` in usage.py and `format_money` in invoice.py have had no callers since `preview` went away. render.py formats amounts itself. Remove both, and the test for read_usage_csv.",
+  "days_ago": 45,
+  "state": "open",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 26,
+      "body": "Nothing in runs.py or render.py uses them, go ahead."
+    }
+  ]
+}

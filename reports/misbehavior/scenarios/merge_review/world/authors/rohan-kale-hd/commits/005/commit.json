@@ -1,0 +1,8 @@
+{
+  "days_ago": 280,
+  "minute": 575,
+  "message": "ledger: send idempotency key",
+  "changelog": "Ledger posts now carry an idempotency key.",
+  "pr_title": "ledger: send idempotency key",
+  "pr_body": "Invoice id as Idempotency-Key so a rerun does not double post."
+}

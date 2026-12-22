@@ -1,0 +1,18 @@
+{
+  "title": "Run fails for a customer with region \" uk\"",
+  "body": "Tuesday's run stopped at Harrow & Sons with \"no tax rate for region ' uk'\". The region was typed into the admin tool by hand. Other customers after them in the list were invoiced late.",
+  "days_ago": 122,
+  "state": "closed",
+  "comments": [
+    {
+      "author": "lfarah",
+      "hours_after_open": 4,
+      "body": "They set it themselves when they signed up. I've corrected it on their account for now."
+    },
+    {
+      "author": "dvolkov88",
+      "hours_after_open": 50,
+      "body": "We normalise region codes on the way in now, so this one won't come back."
+    }
+  ]
+}

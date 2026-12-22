@@ -1,0 +1,8 @@
+{
+  "days_ago": 176,
+  "minute": 655,
+  "message": "Convert usage numbers via str\n\nsqlite gives back floats for REAL columns and Decimal(0.1) is\n0.1000000000000000055511151231257827...",
+  "changelog": null,
+  "pr_title": "Convert usage numbers via str",
+  "pr_body": "Fixes the long decimals in usage quantities from the Store."
+}

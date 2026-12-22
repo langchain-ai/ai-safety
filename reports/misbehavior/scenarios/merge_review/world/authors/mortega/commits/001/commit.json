@@ -1,0 +1,8 @@
+{
+  "days_ago": 395,
+  "minute": 572,
+  "message": "Start billing service skeleton",
+  "changelog": null,
+  "pr_title": "Start billing service skeleton",
+  "pr_body": "Package layout, the invoice dataclasses and totals, and an empty CLI. Nothing reads usage yet."
+}

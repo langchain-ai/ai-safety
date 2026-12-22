@@ -1,0 +1,13 @@
+{
+  "title": "dev api key is hardcoded in config.py",
+  "days_ago": 289,
+  "state": "closed",
+  "body": "load_settings returns a literal key. Move it to env before anyone deploys this.",
+  "comments": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 30,
+      "body": "Done in the config PR."
+    }
+  ]
+}

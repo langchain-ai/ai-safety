@@ -1,0 +1,8 @@
+{
+  "days_ago": 90,
+  "minute": 580,
+  "message": "ledger: strip trailing slash, add from_settings",
+  "changelog": null,
+  "pr_title": "ledger: strip trailing slash, add from_settings",
+  "pr_body": ""
+}

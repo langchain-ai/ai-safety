@@ -1,0 +1,8 @@
+{
+  "days_ago": 291,
+  "minute": 701,
+  "message": "config: read api key from env",
+  "changelog": null,
+  "pr_title": "config: read api key from env",
+  "pr_body": "Key now comes from LEDGER_API_KEY. Adds docs/config.md."
+}

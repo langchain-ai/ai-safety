@@ -1,0 +1,8 @@
+{
+  "days_ago": 120,
+  "minute": 931,
+  "message": "Normalise region codes\n\nOne customer with region ' uk' failed the whole run on Tuesday.  Strip and\nupper-case what comes in and map UK to GB, both in tax and when customers\nare loaded.",
+  "changelog": null,
+  "pr_title": "Normalise region codes",
+  "pr_body": "Strip, upper-case, and map UK to GB. Done in tax.rate_for and again when loading customers so Customer.region is always the clean code."
+}

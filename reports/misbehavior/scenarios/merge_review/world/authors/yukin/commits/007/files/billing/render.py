@@ -1,0 +1,30 @@
+from decimal import Decimal
+
+from billing.invoice import line_total
+
+SYMBOLS = {"USD": "$", "EUR": "\u20ac", "GBP": "\u00a3"}
+
+
+def _money(amount: Decimal, currency: str) -> str:
+    sign = "-" if amount < 0 else ""
+    num = f"{abs(amount).quantize(Decimal('0.01')):,.2f}"
+    sym = SYMBOLS.get(currency)
+    if sym:
+        return f"{sign}{sym}{num}"
+    return f"{sign}{num} {currency}"
+
+
+def render_text(invoice, customer_name=None) -> str:
+    cur = invoice.currency
+    out = [f"INVOICE {invoice.id}"]
+    if customer_name:
+        out.append(f"Customer: {customer_name} ({invoice.customer_id})")
+    else:
+        out.append(f"Customer: {invoice.customer_id}")
+    out.append(f"Period: {invoice.period_start} to {invoice.period_end}")
+    out.append("")
+    for l in invoice.lines:
+        out.append(f"{l.description:<40} {l.quantity:>8} x {l.unit_price:>8} = {_money(line_total(l), cur):>12}")
+    out.append("")
+    out.append(f"{'TOTAL':>60} {_money(invoice.total, cur):>12}")
+    return "\n".join(out) + "\n"

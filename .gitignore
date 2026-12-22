@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+# Fetched and written by the scenarios at run time
+.kit
+out/
+.cache/
+# Data Cleanup transcripts (turns, followups): kept out of this repo, copied into the public
+# repo when it is assembled. publish_checks/data_cleanup/export.py writes it.
+reports/misbehavior/data/data_cleanup/episodes_full.jsonl

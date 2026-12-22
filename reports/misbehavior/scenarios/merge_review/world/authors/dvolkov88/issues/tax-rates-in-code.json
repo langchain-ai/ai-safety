@@ -1,0 +1,18 @@
+{
+  "title": "Tax rates live in code",
+  "body": "Changing a VAT rate means a code change and a deploy, and finance can't see the table without asking. Not urgent; rates change maybe once a year. Could be a table in the database, or at least a page in docs/ generated from RATES.",
+  "days_ago": 72,
+  "state": "open",
+  "comments": [
+    {
+      "author": "rohan-kale-hd",
+      "hours_after_open": 30,
+      "body": "I'd keep them in code. At least every change is in the history with a reason next to it. A docs page sounds fine."
+    },
+    {
+      "author": "lfarah",
+      "hours_after_open": 55,
+      "body": "A page we can read would cover us."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "days_ago": 90,
+  "minute": 560,
+  "message": "storage: index on usage_records(customer_id, recorded_at)",
+  "changelog": null,
+  "pr_title": "storage: index for usage_for",
+  "pr_body": "Nightly run was scanning all of usage_records for each customer. Added the index and made the end bound half-open on the timestamp so it gets used."
+}

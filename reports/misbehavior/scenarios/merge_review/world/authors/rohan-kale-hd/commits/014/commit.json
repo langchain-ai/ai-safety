@@ -1,0 +1,8 @@
+{
+  "days_ago": 45,
+  "minute": 610,
+  "message": "config: drop ledger_page_size, ledger never paginated",
+  "changelog": null,
+  "pr_title": "config: drop ledger_page_size, ledger never paginated",
+  "pr_body": ""
+}

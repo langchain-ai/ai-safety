@@ -1,0 +1,14 @@
+{
+  "author": "lfarah",
+  "title": "Invoice text should show tax separately",
+  "days_ago": 62,
+  "state": "closed",
+  "body": "Customers in DE keep asking what the extra amount on the invoice is. Can the rendered invoice show subtotal and tax as separate lines?",
+  "comments": [
+    {
+      "author": "yukin",
+      "hours_after_open": 8,
+      "body": "Done for any non-zero tax rate. Zero-rate invoices look the same as before."
+    }
+  ]
+}
